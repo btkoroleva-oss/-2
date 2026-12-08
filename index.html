@@ -1,0 +1,1593 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Лукошка в мире смартфона — АЗС ЛУКОЙЛ</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f7f4;color:#171821;font:16px/1.56 system-ui,sans-serif}button,input,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #a92634;outline-offset:3px}p{margin:0 0 13px}h1,h2,h3{line-height:1.15;margin:0 0 15px}h1{font-size:clamp(31px,5vw,53px);letter-spacing:-.05em}h2{font-size:clamp(24px,3.4vw,35px);letter-spacing:-.035em}header{background:#1e202b;color:white;padding:17px clamp(20px,5vw,65px);display:flex;align-items:center;gap:16px;justify-content:space-between}header strong{letter-spacing:.04em}header span{color:#e0dee4;font-size:14px}progress{width:100%;height:7px;display:block;border:0;accent-color:#bb263c}progress::-webkit-progress-bar{background:#e5e0da}progress::-webkit-progress-value{background:#bb263c}.shell{max-width:1320px;margin:auto;display:grid;grid-template-columns:256px minmax(0,1fr);min-height:90vh}aside{padding:24px 14px;background:#f1eeea;border-right:1px solid #e3ddd6}aside h2{font-size:15px;padding-left:10px;letter-spacing:0}nav button{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;color:#31323d;padding:10px;border-radius:8px;font-size:14px}nav button:hover,nav button[aria-current=true]{background:#fff;color:#9b1830}nav .num{width:24px;color:#726771}main{max-width:1000px;width:100%;padding:clamp(18px,4vw,48px)}.meta{font-size:13px;font-weight:700;color:#9b1830;margin-bottom:9px}.flow{display:flex;flex-wrap:wrap;margin:22px 0 17px;gap:7px}.flow button,.thumb,.opt,summary{background:white;border:1px solid #ddd6d2;border-radius:9px;padding:9px 12px;color:#292934}.flow button[aria-current=true],.thumb[aria-pressed=true]{border-color:#bb263c;background:#fff0f1;color:#95182d}.panel{background:#fff;border:1px solid #e6dfda;border-radius:18px;padding:clamp(15px,4vw,33px)}.lead{font-size:18px;max-width:64ch}.hint,.feedback{background:#f2efec;padding:13px 15px;border-radius:10px;margin:13px 0}.feedback.bad{border-left:4px solid #af2537}.feedback.good{border-left:4px solid #22734e}.thumbs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 14px}.shot{margin:0;border-radius:14px;background:#f4f1ee;text-align:center;padding:12px}.shot img{display:block;margin:auto;max-width:100%;height:clamp(220px,53vh,450px);object-fit:contain}.shot figcaption{margin-top:8px;color:#565762}.opt{display:block;width:100%;text-align:left;margin:8px 0}.opt:hover{border-color:#af2537}.controls{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px}.primary,.secondary{padding:10px 15px;border-radius:9px;border:1px solid #a51c32;background:#a51c32;color:white;text-decoration:none;display:inline-block}.secondary{background:white;color:#9b1830}.controls button:disabled{opacity:.38;cursor:default}.form{display:grid;gap:9px}.form label{display:grid;gap:4px}.form input,.form textarea{border:1px solid #bcb5b1;border-radius:8px;padding:8px 10px;width:100%;background:white}.form .two{display:grid;gap:9px;grid-template-columns:1fr 1fr}.form button{justify-self:start}.case{margin:9px 0}.case summary{cursor:pointer}a{color:#9b1830}details.kb{margin-top:20px}.kb summary{width:max-content;cursor:pointer}.kb .form{padding-top:10px}.caption{font-size:13px;color:#555562}.runtime:empty{display:none}[hidden]{display:none!important}@media(max-width:690px){.shell{display:block}aside{padding:12px;border-right:0}aside nav{display:flex;overflow-x:auto;gap:6px}aside nav button{min-width:142px;width:auto;white-space:normal;background:#faf8f5}aside h2{margin-bottom:7px}.form .two{grid-template-columns:1fr}}
+
+body{background:#f6f1f4}
+header{background:linear-gradient(108deg,#1f2031 0%,#302037 70%,#461e39 100%)}
+.shell{max-width:none;grid-template-columns:248px minmax(0,1fr)}
+aside{background:#fbf8fa;border-color:#e5dbe4}
+main{background:radial-gradient(ellipse at 94% 1%,#dcdcff 0%,transparent 53%),radial-gradient(ellipse at 6% 100%,#fbd6db 0%,transparent 65%),linear-gradient(135deg,#fce9ea,#f2eefa 70%,#faf6fb);max-width:none}
+main>*{max-width:1000px}
+.panel{margin-top:23px;border:1px solid #fff;background:#fffcff;box-shadow:0 18px 45px #50254b13;overflow-wrap:anywhere}
+.intro-question{padding:22px;border-radius:14px;background:linear-gradient(115deg,#fae4ed,#eee7fb);border-left:4px solid #a51c32;font-size:clamp(19px,3vw,26px);font-weight:620;line-height:1.35;margin:20px 0 0;animation:arrive .42s ease-out both}
+.intro-question small{display:block;color:#782a48;font-size:12px;font-weight:700;margin-bottom:8px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:instruction}
+.steps li{counter-increment:instruction;display:grid;grid-template-columns:32px 1fr;align-items:start;gap:12px;padding:12px 15px;background:linear-gradient(110deg,#f9eef4,#f8f5ff);border:1px solid #eee2ed;border-radius:12px;animation:arrive .44s ease-out both}
+.steps li::before{content:counter(instruction);background:#773555;color:white;border-radius:50%;display:grid;place-items:center;width:30px;height:30px;font-size:13px;font-weight:700}
+.steps li:nth-child(2){animation-delay:80ms}.steps li:nth-child(3){animation-delay:160ms}.steps li:nth-child(4){animation-delay:240ms}.steps li:nth-child(n+5){animation-delay:320ms}
+.support-note{margin:16px 0 0;color:#514454}
+@keyframes arrive{from{transform:translateY(8px);opacity:0}to{transform:translateY(0);opacity:1}}
+.phone-stage{display:grid;justify-items:center;margin:0;padding:12px;background:radial-gradient(ellipse at 50% 50%,#f6c9d7,transparent 65%),linear-gradient(135deg,#faedf3,#eeebff);border-radius:16px}
+.phone{width:min(250px,100%);border:7px solid #242333;border-radius:31px;background:#242333;box-shadow:0 14px 30px #47275647;overflow:hidden}
+.phone-screen{position:relative;background:#fff}
+.phone-screen img{display:block;width:100%;aspect-ratio:9/19;object-fit:fill}
+.phone-control{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;min-height:48px;color:#fff;text-align:center;font-size:12px;line-height:1.15}
+.phone-control button{background:transparent;color:white;border:0;font-size:22px;min-height:44px}
+.phone-control button:disabled{opacity:.28;cursor:default}
+.phone-links button{position:absolute;bottom:4%;width:20%;height:12%;border:1px solid #a51c324d;background:#f9dbe02b;border-radius:6px}
+.phone-links button:hover,.phone-links button:focus-visible,.phone-target:hover,.phone-target:focus-visible{background:#f2a6bd62}
+.phone-target{position:absolute;border:1px solid #a51c3255;background:#f9dbe030;border-radius:6px}
+.thumbs{justify-content:center;margin:14px 0 0}
+.scene-client{display:flex;align-items:center;gap:14px;background:#f3edf9;border-radius:14px;padding:14px;margin:0 0 16px}
+.scene-client p{margin:3px 0 0}
+.choice-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:stretch;margin-top:14px}
+.person-card{padding:0;margin:0;display:grid;grid-template-rows:65px 1fr;background:#f9f3fa;border:1px solid #e6dae8;border-radius:14px;transition:border-color .2s,background .2s,transform .2s;position:relative}
+.person-card:hover{transform:translateY(-2px)}
+.person-card.is-wrong{background:#ffe0e5;border:2px solid #b71937;color:#7b0e24}
+.person-card.is-right{background:#e5f6eb;border:2px solid #23724e;color:#154e35}
+.portrait{display:block;position:relative;width:67px;height:60px;flex:0 0 67px;margin:4px auto 0;overflow:hidden;border-radius:34px 34px 13px 13px;background:var(--halo,#e6daff)}
+.portrait::before{content:"";position:absolute;inset:39px 8px -25px;background:var(--shirt,#574b97);border-radius:24px 24px 0 0}
+.portrait::after{content:"";position:absolute;top:8px;left:20px;width:28px;height:33px;background:radial-gradient(circle at 35% 59%,#44262f 1px,transparent 2px),radial-gradient(circle at 68% 59%,#44262f 1px,transparent 2px),linear-gradient(var(--hair,#302341) 0 28%,var(--skin,#edbc9c) 28%);border-radius:45% 46% 47% 47%}
+.portrait.v1{--shirt:#922b55;--hair:#542b35;--skin:#dfaa84;--halo:#f1d5e4}
+.portrait.v2{--shirt:#367365;--hair:#322329;--skin:#bd825f;--halo:#dcece8}
+.portrait.v3{--shirt:#3f5899;--hair:#503b38;--skin:#e4aa83;--halo:#dfe6ff}
+.portrait i{position:absolute;z-index:1;left:17px;top:18px;width:34px;height:20px;border:2px solid var(--shirt,#574b97);border-bottom:0;border-radius:14px 14px 0 0}
+.portrait i::after{content:"";position:absolute;top:13px;right:-2px;width:9px;height:7px;border-bottom:2px solid var(--shirt,#574b97);border-radius:0 0 8px 0}
+.held{display:block;margin:0 8px 8px;padding:10px 11px;background:#ffffffac;border:1px solid #b790ad4a;border-radius:9px;min-width:0;line-height:1.37}
+.held strong,.held small{display:block;margin-bottom:4px}.held small{margin:8px 0 0;font-weight:700}
+@media(max-width:690px){.shell{display:block}.choice-grid{grid-template-columns:1fr}.person-card{grid-template-columns:73px minmax(0,1fr);grid-template-rows:auto;align-items:center}.held{margin:8px}.phone{width:min(225px,100%)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.worldbar{display:flex;align-items:center;gap:10px}
+.worldbar button{color:#fff;background:#ffffff18;border:1px solid #ffffff55;border-radius:8px;padding:7px 12px;font-size:14px}
+.game-map{margin:0 0 22px;padding:clamp(12px,3vw,23px);border-radius:23px;background:#29233e;color:#fff;box-shadow:0 16px 38px #3d244248}
+.game-map h2{font-size:22px}
+.map-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:8px}
+.map-grid button{color:#fff;background:#413757;border:1px solid #756388;border-radius:12px;text-align:left;padding:10px 12px;min-height:49px;line-height:1.25}
+.map-grid button:hover,.map-grid button[aria-current=true]{background:#753450;border-color:#ffc6dc}
+.map-grid button.completed{border-color:#85c8a8}
+.guide{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:clamp(9px,3vw,22px);position:relative;margin:18px 0 14px;padding:12px clamp(13px,3vw,24px);border-radius:20px;background:radial-gradient(circle at 0 120%,#553254,transparent 64%),linear-gradient(119deg,#2d2642,#3d2a49);color:white;box-shadow:0 12px 25px #49284b23}
+.guide p{margin:0;font-size:clamp(14px,2vw,17px)}
+.guide strong{display:block;color:#ffdfaa;margin-bottom:2px}
+.guide+.panel{margin-top:14px}
+.mascot-wrap{display:grid;place-items:center;width:99px;min-height:87px;overflow:hidden}
+.mascot{position:relative;width:73px;height:76px;animation:arrive .35s ease-out both}
+.basket-handle{position:absolute;left:18px;top:4px;width:38px;height:40px;border:6px solid #e6a35a;border-bottom:0;border-radius:30px 30px 0 0;box-shadow:inset 0 2px #fff0cc}
+.basket-foot{position:absolute;bottom:0;width:19px;height:9px;background:#842b49;border-radius:12px}.basket-foot.one{left:12px}.basket-foot.two{right:12px}
+.basket-body{position:absolute;inset:28px 3px 6px;border:2px solid #da8247;border-radius:9px 9px 20px 20px;background:repeating-linear-gradient(102deg,#fad18a45 0 5px,#ca7b422c 5px 7px),linear-gradient(#ffda95,#e39a56);box-shadow:inset 0 5px #fff1bd}
+.basket-body::before,.basket-body::after{content:"";position:absolute;top:14px;width:6px;height:8px;background:#49283b;border-radius:50%}.basket-body::before{left:16px}.basket-body::after{right:16px}
+.basket-smile{position:absolute;bottom:9px;left:calc(50% - 6px);width:12px;height:6px;border:2px solid #6c3242;border-top:0;border-radius:0 0 8px 8px}
+.basket-scarf{position:absolute;right:0;top:23px;width:24px;height:12px;border-radius:7px 8px 3px 7px;background:#cb3252;transform:rotate(18deg);box-shadow:0 2px #882540}
+.guide .mission-tag{color:#f1cddd;font-size:12px;font-weight:670;margin:0 0 3px}
+@media(max-width:690px){.mascot-wrap{width:73px}.worldbar{gap:6px}.worldbar button{padding:5px 8px}.guide{margin-top:12px}}
+
+body{background:#170f2b}
+header{position:relative;z-index:2;min-height:66px;background:#181125;border-bottom:1px solid #ffffff1c}
+header strong{font-size:14px;letter-spacing:.095em}
+#status{font-variant-numeric:tabular-nums;color:#e7d8f1}
+progress{height:4px;accent-color:#fc86aa}progress::-webkit-progress-bar{background:#322344}progress::-webkit-progress-value{background:linear-gradient(90deg,#fc7e99,#c296ff)}
+.shell{grid-template-columns:214px minmax(0,1fr);width:100%}
+aside{background:#211730;border-color:#ffffff19;color:#f0e8f8}
+aside h2{color:#f8edff;margin:3px 0 16px}
+nav button{color:#e4d7ee}
+nav .num{color:#c8aabd}
+nav button:hover,nav button[aria-current=true]{background:#463052;color:white}
+main{display:grid;grid-template-columns:minmax(235px,.83fr) minmax(330px,1.4fr);grid-template-rows:auto auto 1fr;align-content:start;gap:0 clamp(18px,3.3vw,48px);padding:clamp(20px,3.5vw,49px);background:radial-gradient(ellipse at 2% 10%,#663761 0%,transparent 52%),radial-gradient(ellipse at 96% 14%,#34245f 0%,transparent 60%),linear-gradient(140deg,#241831,#110d22 78%);min-width:0}
+main>*{max-width:none;min-width:0}
+.game-map{grid-column:1/-1;background:#241934;border-color:#8c658f;border-style:solid;border-width:1px}
+#world-device{grid-column:1;grid-row:2/4;align-self:start;position:sticky;top:16px}
+#lesson-area{grid-column:2;grid-row:2/4;min-width:0}
+.meta{color:#ffc4da}
+h1{font-size:clamp(26px,4vw,49px);color:#fff7ff}
+.guide{margin:12px 0 15px;border:1px solid #8c628e;background:#352346;border-radius:17px;grid-template-columns:1fr;padding:12px 17px}
+.guide strong{font-size:12px;letter-spacing:.06em}
+.guide+.panel{margin-top:0}
+.panel{background:#fffbff;border-color:#fff8;box-shadow:0 14px 32px #0908184a}
+.kb{color:#f8eaff}
+#world-device .console{padding:7px;border-radius:32px;background:linear-gradient(126deg,#d7a7d8,#51426f 34%,#18132c 64%,#8b649b);box-shadow:0 20px 44px #09051983,0 0 23px #c06cf72b;border:1px solid #c39ed5;max-width:410px}
+.world-display{position:relative;border:2px solid #190e32;border-radius:26px;overflow:hidden;background:#181431}
+#world-canvas{display:block;width:100%;aspect-ratio:5/6}
+.world-top{position:absolute;top:0;left:0;right:0;display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:13px;color:#fff;background:linear-gradient(#150f2bd9,transparent);font-size:12px;line-height:1.2;pointer-events:none}
+.world-top::after{content:"";flex:0 0 9px;width:9px;height:9px;background:#adffe1;border-radius:50%;box-shadow:0 0 12px #68ffd2;margin-top:2px}
+.world-bottom{position:absolute;left:0;right:0;bottom:0;padding:10px;background:linear-gradient(transparent,#150e29e8 60%);display:flex;align-items:flex-end;justify-content:center;min-height:60px}
+.world-bottom button{border:1px solid #f8d0ff90;border-radius:950px;background:#59366b;color:#fff;padding:6px 13px;font-size:13px}
+#world-name{font-weight:700;text-shadow:0 1px 4px #090719}
+.world-caption{color:#dfcae9;font-size:12px;text-align:center;margin:10px 0 0}
+.scene-client .portrait,.person-card .portrait{background:radial-gradient(circle at 50% 30%,#fbf2ff,#dbcaef)}
+.portrait::before,.portrait::after{display:none}
+.portrait canvas{width:100%;height:100%;display:block}
+@media(max-width:1040px){.shell{grid-template-columns:174px minmax(0,1fr)}main{grid-template-columns:minmax(195px,.8fr) minmax(280px,1.35fr);gap:0 18px}.choice-grid{grid-template-columns:1fr}.person-card{grid-template-columns:73px minmax(0,1fr);grid-template-rows:auto;align-items:center}.held{margin:8px}}
+@media(max-width:780px){.shell{display:block}aside{padding:12px;border:0}aside nav{display:flex;overflow-x:auto;gap:5px}aside nav button{min-width:126px;width:auto;background:#322344}main{grid-template-columns:minmax(0,1fr);gap:0;padding:17px}#world-device{position:relative;top:auto;grid-row:auto;margin:0 auto 18px;width:min(100%,290px)}#lesson-area{grid-column:1;grid-row:auto}.game-map{grid-row:auto}.world-caption{margin-bottom:0}}
+.world-display .game-map{position:absolute;inset:5px 5px 51px;margin:0;padding:12px;border-radius:19px;background:#26203aee;overflow:auto;z-index:1}.world-display .map-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.world-display .map-grid button{font-size:11px;padding:7px;min-height:37px}.world-display .game-map h2{font-size:16px;margin-bottom:8px}
+
+body{background:#08142c}
+header{background:#08162e;border-bottom:2px solid #eb3049}
+header strong{color:#fff;font-weight:850}
+aside{background:#0c1b36;color:#fff;border-color:#3c5070}
+aside h2,nav button{color:#eef3ff}
+nav .num{color:#c4d3f0}
+nav button:hover,nav button[aria-current=true]{background:#223556;box-shadow:inset 3px 0 #ff465d}
+main{background:radial-gradient(ellipse at 12% 4%,#294364,transparent 51%),radial-gradient(ellipse at 80% 7%,#1e3258,transparent 62%),linear-gradient(150deg,#0f1d36,#070e20);grid-template-columns:minmax(260px,1fr) minmax(330px,1.18fr)}
+.meta{color:#ffd0d5}
+h1{color:white}
+.guide{background:linear-gradient(105deg,#1c3554,#152744);border-color:#768cac;box-shadow:0 10px 24px #03091462}
+.guide strong{color:#ffadb7}
+.panel{background:#fff;border-radius:23px;box-shadow:0 17px 34px #02081e5c,0 4px 8px #0003}
+.steps li{background:linear-gradient(118deg,#fff4f5,#f5f7fd);border-color:#efd8df}
+.steps li::before{background:#bc1735}
+.intro-question{background:linear-gradient(110deg,#fff0f3,#f5f7ff);border-color:#cb1535;color:#14233b}
+.primary,.secondary{min-height:46px;padding:10px 18px;font-weight:720;border-radius:12px;transition:transform .14s,box-shadow .14s,background .14s}
+.primary{background:linear-gradient(#e32743,#bc102d);border-color:#ed5268;box-shadow:0 5px 0 #780d22,0 12px 21px #080e2c4a}
+.secondary{background:#fff;border-color:#dce5f7;color:#a2112c;box-shadow:0 4px 12px #121d3628}
+button:not(:disabled):active,.primary:active,.secondary:active{transform:translateY(2px);box-shadow:none}
+.worldbar button{background:#223754;border-color:#7891b6;min-height:42px}
+#world-device .console{max-width:450px;background:linear-gradient(130deg,#edf3ff 0%,#6684b5 16%,#172944 46%,#12233f 75%,#acbad9);border-color:#b6c6e2;box-shadow:0 19px 41px #02091f9e,0 0 22px #6295ff2b}
+.world-display{background:#091a35;border-color:#061127}
+.world-bottom{background:linear-gradient(transparent,#07152cec 66%)}
+.world-bottom button{background:#b91431;border-color:#ffaab7;min-height:42px;font-weight:720}
+.world-top::after{background:#ff4561;box-shadow:0 0 12px #fb3d51}
+.world-display .game-map{background:linear-gradient(#07142ac7,#091934e8),var(--map-image) center/cover;border-color:#9aabc8}
+.world-display .map-grid button{background:#172f50e8;border-color:#8098bc;min-height:42px}
+.world-display .map-grid button[aria-current=true]{background:#a01531;border-color:#ff9aab}
+.world-display .map-grid button.completed{border-color:#8ee4b3}
+.hero-pose{position:absolute;pointer-events:none;top:16%;left:5%;width:90%;height:65%;overflow:hidden;
+ mask-image:radial-gradient(ellipse 61% 62% at 50% 46%,#000 58%,#000c 73%,transparent 95%);
+ filter:drop-shadow(0 13px 22px #02081888);animation:pose-in .49s cubic-bezier(.2,.75,.2,1) both}
+.hero-pose img{position:absolute;max-width:none;width:400%;height:353%;left:calc(var(--col) * -100%);top:calc(var(--row) * -117.67%);object-fit:fill}
+@keyframes pose-in{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+#guide .secondary{margin-top:9px;min-height:40px;padding:6px 12px}.is-picked,[aria-pressed=true].secondary{outline:2px solid #b02d4b;outline-offset:2px}#guide p{animation:arrive .36s ease-out both}
+#panel>h2,#panel>.scene-client,#panel>.choice-grid,#panel .form{animation:arrive .36s ease-out both}
+#panel .person-card{background:#fff;border-color:#dce5f2;box-shadow:0 5px 12px #12224415}
+#panel .person-card.is-wrong{background:#ffe3e8;border-color:#b71937}
+#panel .person-card.is-right{background:#e5f6eb;border-color:#23724e}
+#panel .held{background:#f8faff;border-color:#dce5f2}
+.device-demo{border-radius:inherit;display:grid;justify-items:center;padding:35px 9px 62px;background:radial-gradient(ellipse,#345b8a,#10274b 70%);min-height:440px}
+.device-demo .phone{width:min(252px,100%);border:0;border-radius:16px;background:#081b35}
+.device-demo .phone-screen img{max-height:56vh;object-fit:fill}
+#panel .thumbs{justify-content:flex-start;margin:0}
+#panel .thumb{min-height:44px}
+#panel .thumb[aria-pressed=true]{background:#fff0f2;border-color:#be1735;color:#a3122f}
+.phone-links button,.phone-target{border:1.5px solid #d51a3b;background:#ff305537;box-shadow:0 0 0 2px #fff8 inset;transition:background .17s}
+.phone-links button:hover,.phone-target:hover{background:#ff305567}
+.device-actions{display:flex;gap:9px;flex-wrap:wrap;margin:5px 0 18px}
+#screen-zoom{border:1px solid #667b9c;border-radius:22px;background:#0b1b35;color:white;max-width:min(96vw,540px);padding:10px 16px 16px;box-shadow:0 20px 50px #0009}
+#screen-zoom::backdrop{background:#050c1ee0}
+#screen-zoom header{position:static;padding:0 0 9px;min-height:0;background:transparent;border:0}
+#screen-zoom .phone{width:min(360px,80vw);margin:auto;border:0}
+#screen-zoom .phone-screen img{max-height:76vh}
+@media(max-width:1040px){main{grid-template-columns:minmax(205px,.83fr) minmax(270px,1.27fr)}}
+@media(max-width:780px){main{grid-template-columns:minmax(0,1fr)}aside nav button{background:#1a2b48}.device-demo{min-height:0}.device-demo .phone{width:min(240px,100%)}}
+@media(prefers-reduced-motion:reduce){.hero-pose,#guide p,#panel>*{animation:none!important}}
+
+.shell{display:block;max-width:1500px}
+main{padding:clamp(17px,3vw,44px) clamp(20px,5.5vw,89px);grid-template-columns:minmax(270px,.92fr) minmax(330px,1.22fr)}
+header{flex-wrap:wrap}
+.worldbar{flex-wrap:wrap}
+.worldbar button{white-space:normal}
+#game-map{grid-row:1;grid-column:1/-1;background:linear-gradient(90deg,#091831dd,#152a48e6),var(--map-image) center/cover;border-color:#7892b6;scroll-margin-top:16px}
+.map-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.map-region{padding:12px;min-width:0;border:1px solid #7894b4;border-radius:18px;background:linear-gradient(150deg,var(--zone),#132642 73%);box-shadow:0 7px 16px #030b2450}
+.map-region h3{font-size:17px;margin:0 0 12px}
+.map-region button{display:block;width:100%;margin-top:6px;font-size:14px;min-height:44px;background:#172b48;border-color:#7190ac}
+.map-region button[aria-current=true]{background:#b01632;border-color:#ffb6bf}
+.map-region button.completed{border-color:#82c9a8}
+#course-settings{position:relative}
+#course-settings summary{background:#223754;border:1px solid #7891b6;color:#fff;min-height:42px}
+#course-settings div{position:absolute;right:0;top:calc(100% + 8px);padding:14px;background:#162b49;min-width:min(240px,86vw);border-radius:14px;border:1px solid #839ab5;z-index:4}
+#course-settings label{display:flex;gap:8px;align-items:center;padding:6px 3px;color:#fff}
+#course-settings button{margin:4px 0}
+.device-actions{margin-bottom:12px}
+#world-device{justify-self:center;width:min(100%,450px)}
+#world-device .console{margin:auto}
+.world-top span:first-child{display:block}
+.world-top span:last-child{display:block;margin-top:3px;font-weight:450;color:#edebf8}
+.panel h2{line-height:1.16}
+.panel .scope{font-size:13px;color:#546078;margin-top:12px}
+.trainer-actions{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 4px}
+.terminal{background:#f4f7fb;border:1px solid #d8e3f0;border-radius:19px;padding:15px;margin:11px 0}
+.terminal h3{margin-bottom:10px;font-size:17px;color:#1c3254}
+.form summary{cursor:pointer}
+.sequence{list-style:none;padding:0;margin:10px 0;display:flex;gap:8px;flex-wrap:wrap}
+.sequence li{border-radius:12px;padding:7px 10px;background:#eaf1fb;color:#17345b}
+.case-list{display:grid;gap:8px}
+.case-answer{border-radius:16px;margin:10px 0;padding:13px;background:#f2f6fd;border-left:4px solid #36668d}
+#course-launch,#course-hint,#reset-dialog{border:1px solid #8ba2c5;border-radius:24px;background:#fff;color:#15243e;max-width:min(94vw,760px);padding:clamp(18px,4vw,38px);box-shadow:0 20px 54px #0009}
+#course-launch::backdrop,#course-hint::backdrop,#reset-dialog::backdrop{background:#061127e8}
+#course-launch h1{color:#132543}
+.launch-layout{display:grid;grid-template-columns:minmax(138px,.78fr) 1fr;gap:25px;align-items:center}
+.launch-phone{height:260px;border-radius:26px;border:7px solid #1c3458;position:relative;overflow:hidden;background:radial-gradient(ellipse,#5278a2,#132949 70%)}
+.launch-phone .hero-pose{top:8%;height:84%}
+#settings-status{display:block;font-size:12px}
+body.no-motion *,body.no-motion *::before,body.no-motion *::after{animation:none!important;transition:none!important}
+@media(max-width:970px){.map-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:780px){main{grid-template-columns:minmax(0,1fr)}#game-map{grid-row:auto}.worldbar{gap:6px}}
+@media(max-width:460px){.launch-layout,.map-grid{grid-template-columns:1fr}.launch-phone{height:170px;width:160px;margin:auto}}
+.region-mini{width:100%;height:clamp(68px,10vw,110px);display:block;border-radius:11px;object-fit:cover;object-position:50% 63%;border:1px solid #8baacc66;margin:0 0 10px}
+#active-screen[role=button]{cursor:zoom-in}
+.choice-grid .is-right{animation:correct-glow .35s ease-out both}
+@keyframes correct-glow{from{box-shadow:0 0 0 4px #5fc288aa}to{box-shadow:0 5px 12px #12224415}}
+
+:root{--ink:#172940;--red:#bd1a36;--line:#e0e8f2}
+body{background:#f4f8fc;color:var(--ink)}
+header{background:#fff;color:var(--ink);border-bottom:1px solid #e1e9f4;box-shadow:0 3px 14px #25466b12}
+header strong{color:#172c47}
+#status{color:#4b607a}
+progress::-webkit-progress-bar{background:#edf2f8}
+progress::-webkit-progress-value{background:linear-gradient(90deg,#e23c50,#b71e3c)}
+.worldbar button,#course-settings summary{background:#fff;border-color:#c9d8ea;color:#1c3656}
+#map-toggle{background:#be1a38;color:#fff;border-color:#be1a38;font-weight:750}
+#course-settings div{background:#fff;border-color:#c9d8ea;box-shadow:0 8px 22px #203d681e}
+#course-settings label{color:#1c3656}
+main{background:radial-gradient(ellipse at 0 0,#fff0ed 0,transparent 48%),radial-gradient(ellipse at 100% 23%,#e6f2ff,transparent 60%),linear-gradient(150deg,#f9fcff,#eef5fb)}
+h1{color:#172940}
+.meta{color:#a61936}
+.guide{background:linear-gradient(110deg,#fff2f3,#fff);border-color:#edd6dd;box-shadow:0 10px 22px #23365a10;color:#243952}
+.guide strong{color:#a61936}
+.panel{background:#fff;border-color:#e2e9f3;box-shadow:0 15px 33px #335a871b,0 2px 4px #335a8710}
+.kb,.world-caption{color:#3d5470}
+#world-device .console{border-color:#cbd9ea;background:linear-gradient(135deg,#fcfdff,#d0dcee 40%,#839ab8 65%,#dae5f5);box-shadow:0 17px 38px #4664862b}
+.world-display{border-color:#e2eaf5;background:#d8eafa}
+.world-scene{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.world-scene img{position:absolute;width:auto;height:200%;max-width:none;left:50%;top:calc(var(--scene-row) * -100%);translate:var(--scene-center) 0}
+.world-top{color:#1b304e;background:linear-gradient(#f9fcfff2,#f9fcffb3,transparent);padding:14px 14px 23px}
+.world-top span:last-child{color:#385477}
+#world-name{text-shadow:none}
+.world-bottom{background:linear-gradient(transparent,#f5fbffe3 60%)}
+.world-bottom button{background:#fff;border-color:#e1a0aa;color:#a01630;box-shadow:0 4px 12px #4a57762a}
+.world-viewport{height:clamp(350px,42vw,525px);position:relative}
+.hero-pose{top:21%;height:64%}
+.launch-phone{background:linear-gradient(145deg,#d9edff,#fff2ef);border-color:#a4b8d2}
+#game-map{background:#fff;border-color:#d3e1ef;color:#1d3454;box-shadow:0 13px 32px #335a871d;display:grid;gap:12px}
+#game-map h2{font-size:clamp(23px,3vw,34px);margin:0}
+.map-board{width:100%;aspect-ratio:3/2;max-height:500px;overflow:hidden;position:relative;border-radius:20px;border:1px solid #d9e6f6;background:#e7f4ff}
+.map-board>img{width:100%;height:100%;object-fit:fill;display:block}
+.map-pin{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);display:grid;justify-items:center;gap:3px;border:0;background:transparent;color:#142e4e;font-weight:750;text-align:center;font-size:clamp(10px,1.6vw,15px);min-width:40px;padding:0;z-index:1}
+.map-pin:not(:disabled):active{transform:translate(-50%,-46%)}
+.pin-marker{display:grid;place-items:center;width:clamp(31px,4.2vw,49px);height:clamp(31px,4.2vw,49px);border:3px solid #fff;border-radius:50% 50% 50% 12%;transform:rotate(-45deg);color:#fff;box-shadow:0 6px 15px #203a6b5c}
+.pin-marker{background:#bf203b}
+.pin-marker span{transform:rotate(45deg);font-size:clamp(12px,2vw,20px)}
+.pin-label{padding:3px 9px;background:#fff;border:1px solid #d7e6f5;border-radius:10px;box-shadow:0 3px 12px #25496a2a}
+.map-pin[aria-pressed=true] .pin-marker,.map-pin:hover .pin-marker{background:#134b83;box-shadow:0 0 0 6px #fff8,0 6px 18px #163d8059}
+.map-grid{display:block}
+.map-region{border:1px solid #dde9f5;background:#f5faff;box-shadow:none;padding:13px}
+.map-region h3{margin:0 0 8px}
+.map-region .map-actions{display:flex;gap:7px;flex-wrap:wrap}
+.map-region button{background:#fff;color:#223d5d;border-color:#c7daed;min-height:43px;width:auto;margin:0}
+.map-region button[aria-current=true]{background:#bd1937;color:white;border-color:#bd1937}
+.map-region button.completed{border-color:#72ba97}
+.cast-person{position:relative;display:block;overflow:hidden;width:100%;height:clamp(110px,13vw,166px);pointer-events:none;
+ background:radial-gradient(ellipse at 50% 93%,#b6cee072 0%,transparent 54%);animation:cast-enter .4s cubic-bezier(.22,.78,.2,1) both}
+.cast-person img{position:absolute;height:100%;width:100%;object-fit:contain;inset:0}
+.scene-client .cast-person{flex:0 0 clamp(70px,12vw,128px);height:clamp(110px,14vw,166px)}
+.choice-grid{align-items:stretch}
+.person-card{grid-template-rows:auto 1fr}
+.person-card .held{margin:0 8px 8px}
+@keyframes cast-enter{from{opacity:0;transform:translateY(13px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.stage-enter{animation:stage-enter .42s cubic-bezier(.18,.77,.22,1) both;animation-delay:var(--delay,0ms)}
+@keyframes stage-enter{from{opacity:0;transform:translateY(12px);filter:blur(3px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@media(max-width:1040px){.person-card{grid-template-columns:clamp(70px,12vw,132px) minmax(0,1fr);grid-template-rows:auto}.person-card .held{margin:8px}}
+@media(max-width:780px){.world-viewport{height:350px}#game-map{padding:12px}.map-board{max-height:none}.pin-label{padding:2px 4px}.map-region{padding:9px}}
+@media(prefers-reduced-motion:reduce){.stage-enter,.cast-person{animation:none!important}}
+.map-board{max-height:none;max-width:920px;margin:0 auto}
+.map-grid{width:min(100%,920px);margin:0 auto}
+.cast-person .cast-frame{position:relative;display:block;overflow:hidden;width:auto;height:100%;aspect-ratio:var(--aspect);margin:auto;mask-image:radial-gradient(ellipse 83% 65% at 50% 50%,#000 55%,#000d 76%,transparent 99%)}
+.cast-person .cast-frame img{inset:auto;top:0;left:calc(var(--col) * -100%);width:calc(var(--cols) * 100%);max-width:none;height:100%;object-fit:fill}
+.device-demo .phone{width:min(252px,100%,26.5vh)}
+#screen-zoom .phone{width:min(360px,80vw,36vh)}
+@media(max-width:780px){.device-demo .phone{width:min(240px,100%,26.5vh)}}
+
+main[data-view=welcome],main[data-view=location]{grid-template-columns:minmax(0,1fr);grid-template-rows:auto}
+#game-map,#location-view{grid-row:1;grid-column:1/-1}
+#game-map{margin:0}
+.welcome-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px;max-width:920px;width:100%;margin:0 auto 4px}
+.welcome-top h1{margin:0;font-size:clamp(27px,4.4vw,51px)}
+.welcome-top .meta{margin-bottom:5px}
+.welcome-top .intro-line{margin:9px 0 0;color:#405a77}
+#game-map .map-board{max-width:920px;aspect-ratio:3/2}
+#location-view{padding:clamp(13px,3vw,28px);background:#fff;border:1px solid #d3e1ef;border-radius:24px;box-shadow:0 13px 32px #335a871d}
+.location-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.location-head h1{margin:0}
+.location-head .meta{margin:0 0 5px}
+.location-stage{position:relative;min-height:clamp(350px,44vw,535px);max-width:1100px;margin:auto;overflow:hidden;border-radius:20px;border:1px solid #d9e6f6;isolation:isolate;display:flex;align-items:flex-end;background:#e7f4ff}
+.location-scene{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.location-scene img{width:200%;height:200%;max-width:none;position:absolute;left:calc(var(--col) * -100%);top:calc(var(--row) * -100%);object-fit:fill}
+.location-themes{position:absolute;inset:0}
+.location-themes .map-pin{z-index:1}
+.location-themes .map-pin.completed .pin-marker{background:#20885d}
+.location-themes .map-pin:disabled .pin-marker{background:#788ba3}
+.location-themes .pin-label{max-width:clamp(76px,20vw,180px);white-space:normal;line-height:1.15}
+@media(max-width:580px){.location-themes .pin-label{font-size:11px;max-width:24vw}}
+.lesson-location{margin-bottom:10px;min-height:39px;padding:7px 12px;font-size:13px}
+@media(max-width:580px){.location-stage{min-height:320px}}
+
+.key-point{padding:.04em .19em;border-radius:.25em;color:#711730;background:#ffe0e7;font-weight:760;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.micro-slide h2{margin-bottom:11px}
+.micro-slide p{font-size:clamp(18px,2.2vw,23px);line-height:1.42;margin-bottom:8px}
+.micro-slide .micro-detail{font-size:15px;color:#405a77}
+.slide-count{color:#526780;font-size:13px;margin-bottom:9px;font-weight:700}
+.mini-note{margin-top:14px;background:#f5f9ff;border:1px solid #dbe7f3;border-radius:13px;padding:0 12px}
+.mini-note>summary{background:none;border:0;padding:9px 0;font-weight:750;color:#203955;cursor:pointer}
+.mini-note ul{margin:3px 0 12px;padding-left:20px}
+.mini-note li{margin:5px 0;line-height:1.35}
+.error-lab .case-list{gap:4px}
+.error-lab .scene-client{margin-bottom:8px}
+.error-lab .scene-client p{font-size:18px;line-height:1.45}
+.error-lab .trainer-actions{margin-top:7px}
+.error-lab .error-choice{width:100%;text-align:left}
+.error-lab .error-choice[aria-pressed=true]{background:#fff0f3;border-color:#bd1a36}
+.error-lab .error-choice.good{background:#e6f6ec;border-color:#277e54;color:#184d35}
+.error-lab .error-choice.bad{background:#ffe3e8;border-color:#b71937}
+.error-lab .terminal{margin:8px 0}
+@media(prefers-reduced-motion:reduce){.micro-slide{animation:none}}
+
+.route-status{margin:0 auto;width:100%;max-width:920px;padding:10px 13px;border:1px solid #dbe7f4;border-radius:12px;background:#f3f8ff;color:#314e70;font-size:14px}
+.map-pin:disabled,.location-themes button:disabled{cursor:default}
+.map-pin:disabled .pin-marker{background:#788ba3;box-shadow:0 4px 9px #203a6b48}
+.map-pin:disabled .pin-label{background:#eff4fa;color:#334c67}
+.map-pin.is-next .pin-marker{box-shadow:0 0 0 5px #fff9,0 0 0 8px #bc23455e,0 6px 15px #203a6b5c}
+
+body{font-family:"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;color:#182842;background:#f8faff}
+h1,h2,h3{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;font-weight:750;letter-spacing:-.025em}
+header{border:0;box-shadow:none;min-height:61px;background:#fff;padding-block:10px}
+header strong{font-size:15px;font-weight:750;letter-spacing:0}
+#status{font-weight:560}
+#progress,#lesson-area>#meta{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0;margin:0;border:0}
+main{background:radial-gradient(ellipse at 18% 10%,#fff0ed,transparent 46%),linear-gradient(135deg,#fffafa 0%,#f6f7ff 72%,#eef6ff);padding-top:clamp(18px,3vw,37px);min-height:calc(100dvh - 61px)}
+#lesson-area{padding-top:2px}
+#lesson-area h1{font-size:clamp(29px,4vw,46px);line-height:1.05;margin-bottom:clamp(15px,2.4vw,24px);overflow-wrap:break-word;text-wrap:balance}
+.lesson-location{margin-bottom:13px;font-size:14px;min-height:37px;padding:6px 0;background:transparent;border:0;box-shadow:none}
+.lesson-location:hover{color:#801329;text-decoration:underline}
+#world-device .console{border:0;padding:5px;border-radius:30px;background:linear-gradient(136deg,#fdfdff,#d1dbee);box-shadow:0 15px 33px #3a567026}
+.world-display{border:0}
+.world-viewport{height:clamp(305px,39vw,480px)}
+.device-demo{padding:16px 9px;min-height:0;background:radial-gradient(ellipse,#e4effe,#c6d8ee 72%)}
+.device-demo .phone{border-radius:13px}
+.panel{border:0;box-shadow:0 9px 24px #52658915;background:#fff;padding:clamp(17px,3.1vw,30px);margin-top:0}
+.panel h2{font-size:clamp(23px,3.2vw,34px);line-height:1.15}
+#lesson-area[data-step="0"] .panel,#lesson-area[data-step="1"] .panel{
+ background:transparent;border:0;box-shadow:none;padding:0
+}
+.intro-question{border:0;border-radius:0;background:transparent;max-width:25ch;margin:0;padding:0;
+ color:#182842;font-weight:690;font-size:clamp(23px,3.35vw,36px);line-height:1.21;letter-spacing:-.012em;text-wrap:balance}
+.intro-question small{color:#47607e;font-size:13px;font-weight:600;margin:0 0 10px;letter-spacing:0}
+.micro-slide p{font-size:clamp(17px,2vw,22px);line-height:1.48;max-width:43ch}
+.micro-slide h2{font-size:clamp(22px,3vw,32px)}
+.micro-slide .micro-detail{font-size:16px}
+.mini-note{border:0;background:#eef3fc}
+.controls{margin-top:clamp(18px,3vw,29px);justify-content:flex-start;flex-wrap:wrap;gap:10px}
+.controls #next{margin-left:auto}
+.controls .secondary{min-height:40px;background:#fff;border-color:#e2eaf5}
+#hint-open{box-shadow:none;border:0;background:transparent;color:#405b7c;padding-inline:6px;font-weight:600}
+#hint-open:hover{text-decoration:underline;color:#9b1731}
+.controls .primary{box-shadow:0 4px 12px #951a2f35;border:0;background:#c41e3c}
+#course-settings .kb{margin:8px 0 0;color:#243954}
+#course-settings .kb summary{background:#f4f7fc;color:#284163;border:0;padding:6px;min-height:34px;font-size:14px;width:100%}
+#course-settings .form{width:min(275px,82vw)}
+#course-settings .form label{display:grid;color:#243954}
+.scene-client{background:#f0f4fb}
+#panel .person-card{border-color:transparent;box-shadow:0 4px 13px #20375521}
+#panel .held{border:0}
+@media(max-width:780px){.world-viewport{height:285px}#lesson-area[data-step="0"] .panel{margin:12px 0}.controls{margin-top:19px}}
+
+.hero-pose{top:auto;left:50%;bottom:3%;width:min(100%,410px);height:auto;aspect-ratio:1;translate:-50% 0;filter:drop-shadow(0 11px 14px #0b243d36);mask-image:none}
+.hero-pose img{width:300%;height:200%;left:calc(var(--col) * -100%);top:calc(var(--row) * -100%);object-fit:fill}
+main[data-mode=dialogue]{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 clamp(10px,2.6vw,32px)}
+main[data-mode=dialogue] #world-device{width:100%;max-width:690px}
+main[data-mode=dialogue] #world-device .console{max-width:none;background:none;box-shadow:none;padding:0}
+.dialogue-stage{margin:0;position:relative;isolation:isolate;aspect-ratio:3/2;display:flex;align-items:flex-end;justify-content:flex-start;background:#e9eff8;border-radius:24px;overflow:hidden;box-shadow:0 12px 28px #2d4f7030}
+.call-art{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.call-art img{position:absolute;top:calc(var(--row) * -100%);left:calc(var(--col) * -100%);width:200%;height:200%;max-width:none;object-fit:fill}
+.dialogue-stage::after{content:"";position:absolute;inset:47% 0 0;z-index:-1;background:linear-gradient(transparent,#142b4b45 48%,#142b4b90)}
+.call-line{margin:clamp(8px,2vw,17px);max-width:94%;padding:8px 12px 9px;border-radius:14px;background:#fffef8f2;color:#172b46;font-size:clamp(14px,1.55vw,18px);line-height:1.35;box-shadow:0 3px 12px #10214430}
+.call-line strong{display:block;color:#a61936;font-size:12px;margin-bottom:3px}
+.call-line p{margin:0}
+.choice-grid.dialogue-choices{grid-template-columns:minmax(0,1fr);gap:7px}
+.dialogue-choices .opt{display:block;padding:0;margin:0}
+.dialogue-choices .held{margin:0;padding:9px 12px;line-height:1.4}
+.dialogue-choices .held strong{font-size:13px;color:#375570}
+.dialogue-choices .opt.is-right .held,.dialogue-choices .opt.is-wrong .held{background:transparent}
+@media(max-width:780px){main[data-mode=dialogue]{grid-template-columns:minmax(0,1fr)}main[data-mode=dialogue] #world-device{width:100%}.hero-pose{width:min(94%,290px)}}
+@media(max-width:420px){.dialogue-stage{min-height:235px}.call-line{font-size:13px;max-width:97%}}
+
+.object-pin{min-width:46px}
+.object-icon{position:relative;display:block;width:clamp(48px,8vw,94px);aspect-ratio:1;
+ filter:drop-shadow(0 6px 8px #21345246);transition:scale .18s ease,filter .18s ease}
+.object-art{display:block;position:absolute;inset:0;overflow:hidden}
+.object-art img{position:absolute;top:calc(var(--row) * -100%);left:calc(var(--col) * -100%);height:300%;width:400%;max-width:none;object-fit:fill}
+.object-pin:hover .object-icon,.object-pin:focus-visible .object-icon{scale:1.12;filter:drop-shadow(0 7px 12px #6b284e80)}
+.object-pin:disabled .object-art{filter:saturate(.3) opacity(.72)}
+.object-pin.is-next .object-icon{filter:drop-shadow(0 3px 5px #ffffff) drop-shadow(0 3px 7px #bc234580)}
+.object-status{position:absolute;bottom:1px;right:1px;display:grid;place-items:center;width:19px;height:19px;border-radius:50%;background:#15714c;color:#fff;border:1.5px solid #fff;font-size:12px;line-height:1}
+.object-pin:disabled .object-status{background:#344a67;font-size:10px}
+.faq-toolbar{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.faq-list{border-radius:12px;background:#eef4fc;margin-top:12px;padding:0 10px}
+.faq-list summary{padding:8px 0;background:transparent;border:0;font-weight:700}
+.faq-options{display:grid;gap:5px;max-height:268px;overflow:auto;padding:0 0 9px}
+.faq-options button{font:inherit;line-height:1.3;padding:6px 8px;background:#fff;border:1px solid #d6e2f0;border-radius:8px;text-align:left;color:#193553}
+.faq-options button[aria-pressed=true]{border-color:#b91837;color:#a01934}
+.dialogue-stage.faq-answer{aspect-ratio:auto;min-height:clamp(310px,39vw,565px);padding-top:clamp(98px,15vw,225px)}
+.dialogue-stage.faq-answer .call-art img{width:auto;min-width:200%;height:200%;left:50%;translate:calc(-25% - var(--col)*50%) 0;object-fit:fill}
+.dialogue-stage.faq-answer .call-line{width:100%;max-width:none;font-size:clamp(14px,1.55vw,18px)}
+.call-line p+p{margin-top:7px}
+.checklist-final{margin:12px 0 18px;display:grid;gap:9px}
+.checklist-final label{display:flex;align-items:flex-start;gap:9px;padding:9px 11px;border-radius:11px;background:#f3f6fb;line-height:1.32}
+.checklist-final input{accent-color:#be2141;flex:none;width:17px;height:17px}
+.outcome-list{padding-left:20px;margin:0 0 14px}
+.outcome-list li{margin-bottom:7px}
+@media(max-width:580px){.object-icon{width:clamp(41px,12vw,60px)}.object-status{width:15px;height:15px;font-size:9px}}
+
+main[data-mode=faq-full],main[data-mode=station]{--scene-limit:min(1060px,max(440px,calc((100dvh - 155px)*1.5)));grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:0}
+main[data-mode=faq-full] #lesson-area,main[data-mode=station] #lesson-area{display:contents}
+main[data-mode=faq-full] #lesson-location,main[data-mode=station] #lesson-location,
+main[data-mode=faq-full] #lesson-area>h1,main[data-mode=station] #lesson-area>h1,
+main[data-mode=faq-full] #panel,main[data-mode=station] #panel{display:none}
+main[data-mode=faq-full] #world-device,main[data-mode=station] #station-scene{grid-column:1;grid-row:1;width:100%;max-width:var(--scene-limit);justify-self:center;position:relative;top:auto}
+main[data-mode=faq-full] #world-device .console{max-width:none;background:none;padding:0;box-shadow:none}
+main[data-mode=faq-full] .world-display{background:none}
+main[data-mode=faq-full] .dialogue-stage{aspect-ratio:3/2;min-height:0;padding-top:0}
+main[data-mode=faq-full] .call-art img{width:200%;min-width:0;height:200%;left:calc(var(--col) * -100%);top:calc(var(--row) * -100%);translate:none;object-fit:fill}
+main[data-mode=faq-full] .call-line{margin:clamp(10px,2vw,24px);width:min(84%,850px);max-width:none;font-size:clamp(15px,2vw,24px);line-height:1.3}
+main[data-mode=faq-full] .controls,main[data-mode=station] .controls{grid-column:1;grid-row:2;max-width:var(--scene-limit);width:100%;justify-self:center;margin-top:12px}
+main[data-mode=faq-full] .controls #next{margin-left:auto}
+#station-scene{margin:0;aspect-ratio:3/2;overflow:hidden;isolation:isolate;background:#dce8f8;border-radius:24px;box-shadow:0 12px 25px #203e6a26;color:#fff}
+.station-art{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;z-index:-2}
+.station-hero{position:absolute;bottom:1%;left:18%;width:clamp(96px,35%,430px);height:auto;aspect-ratio:1;translate:-50% 0;overflow:hidden;filter:drop-shadow(0 10px 11px #112b4a38);z-index:-1}
+.station-hero img{position:absolute;max-width:none;top:calc(var(--row)*-100%);left:calc(var(--col)*-100%);width:300%;height:200%;object-fit:fill}
+.station-board{position:absolute;left:41%;top:29.5%;width:50%;height:31%;padding:clamp(7px,2vw,21px);overflow:auto;color:#f4f6ff;
+ font-family:Consolas,"Cascadia Mono",monospace;text-shadow:0 0 6px #92dcff49;scrollbar-color:#6d87a3 transparent}
+.station-board h2{font-family:inherit;color:#ffdc92;font-size:clamp(15px,3vw,36px);letter-spacing:0;margin:0 0 clamp(4px,1vw,11px)}
+.station-board p,.station-board li{font-size:clamp(11px,1.8vw,22px);line-height:1.23;margin:0 0 6px}
+.station-board ul{padding-left:1.1em;margin:0}
+.station-board .direction{color:#d4f5ff}
+.print-a11y{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0}
+@media(max-width:600px){
+ main[data-mode=faq-full] .dialogue-stage{min-height:280px}
+ main[data-mode=faq-full] .call-art img{width:auto;min-width:200%;left:50%;translate:calc(-25% - var(--col)*50%) 0}
+ main[data-mode=faq-full] .call-line{width:calc(100% - 20px);max-width:none}
+ #station-scene{aspect-ratio:1.23}
+ .station-board{padding:6px}
+}
+
+.call-line.chat-popup{position:relative;width:fit-content!important;max-width:min(78%,780px)!important;margin:clamp(14px,3vw,29px);padding:12px 16px;border:1px solid #e0ebfa;border-radius:18px;background:#fff;color:#183454;box-shadow:0 8px 24px #081a3f3d;isolation:isolate;animation:chat-pop .36s cubic-bezier(.18,.88,.27,1.35) both;transform-origin:10% 92%}
+.call-line.chat-popup::after{content:"";position:absolute;bottom:-7px;left:19px;width:13px;height:13px;background:inherit;border-right:1px solid #e0ebfa;border-bottom:1px solid #e0ebfa;transform:rotate(45deg);z-index:-1}
+.call-line.chat-popup.is-operator{margin-left:auto;background:#edf6ff;transform-origin:90% 92%}
+.call-line.chat-popup.is-operator::after{left:auto;right:19px}
+@keyframes chat-pop{from{opacity:0;transform:translateY(9px) scale(.88)}to{opacity:1;transform:translateY(0) scale(1)}}
+main[data-mode=feature],main[data-mode=addon],main[data-mode=quiz]{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:0}
+main[data-mode=feature] #lesson-area,main[data-mode=addon] #lesson-area,main[data-mode=quiz] #lesson-area{grid-column:1;grid-row:auto;width:min(100%,1020px);justify-self:center}
+main[data-mode=quiz] #world-device{grid-column:1;grid-row:1;max-width:800px;width:100%;position:relative;top:auto}
+main[data-mode=quiz] #world-device .console{padding:0;background:none;max-width:none;box-shadow:none}
+main[data-mode=quiz] #world-device .dialogue-stage{max-height:340px}
+main[data-mode=quiz] #panel, main[data-mode=addon] #panel{background:transparent;box-shadow:none;padding:0}
+.feature-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px}
+.feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.feature-icon{display:grid;place-content:center;justify-items:center;min-height:95px;padding:6px;border-radius:14px;background:#f0f6ff;border:1px solid #dae6f6;color:#254265;font-size:12px;font-weight:720}
+.feature-icon:hover,.feature-icon:focus-visible,.feature-icon.revealed{border-color:#c72d45;background:#fff2f4}
+.feature-icon .object-icon{width:clamp(40px,6vw,68px)}
+.feature-list{margin:0;padding:11px 14px 11px 29px;border-radius:15px;background:#f5f8fc}
+.feature-list li{padding:3px 0}
+.universal-copy{background:#fff;padding:clamp(14px,3vw,28px);border-radius:22px;box-shadow:0 8px 24px #3d568120}
+.universal-copy p{margin:0 0 12px;line-height:1.47}
+.universal-copy p:last-child{margin-bottom:0}
+.limit-layout{display:grid;grid-template-columns:1fr minmax(105px,32%);gap:16px}
+.limit-layout .limit-art{display:grid;align-items:start;justify-items:center;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.limit-art img{display:block;width:100%;max-height:300px;object-fit:contain;border-radius:9px;background:#f0f4fa}
+.game-field{position:relative;isolation:isolate;overflow:hidden;border-radius:22px;background:#e3efff;min-height:245px;padding:clamp(105px,16vw,182px) clamp(7px,2vw,20px) 18px}
+.game-art{position:absolute;inset:0;overflow:hidden;z-index:-2}
+.game-art img{position:absolute;width:300%;height:300%;max-width:none;left:calc(-100% * var(--col));top:calc(-100% * var(--row));object-fit:fill}
+.game-field::after{content:"";position:absolute;inset:42% 0 0;background:linear-gradient(transparent,#eaf5ff75 38%,#e1edfae6);z-index:-1}
+#case-controls{display:flex;flex-wrap:wrap;gap:7px;margin:0}
+.game-platforms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;position:relative;z-index:2}
+.game-platforms button{min-width:0;min-height:66px;text-align:left;font-weight:650;color:#213957;border:1px solid #b9cadf;border-radius:13px;padding:9px 10px;background:#fffcfd;box-shadow:0 5px 0 #8ea9c6;line-height:1.27}
+.game-platforms button:not(:disabled):hover{background:#fff0f3;border-color:#c12d4e}
+.game-platforms button.is-right{background:#e7f9ec;border-color:#26845a;box-shadow:0 5px 0 #60a78a}
+.game-platforms button.is-wrong{background:#ffe7eb;border-color:#ba2540;box-shadow:0 5px 0 #ac5772}
+.game-platforms button:disabled{opacity:.7;cursor:default}
+.game-platforms strong{display:block;font-size:12px;margin-bottom:3px}
+.game-runner{display:block;position:absolute;z-index:3;left:50%;top:7px;width:clamp(76px,13vw,143px);aspect-ratio:1;translate:-50% 0;overflow:hidden;pointer-events:none;filter:drop-shadow(0 6px 6px #1d38536b)}
+.game-runner img{position:absolute;width:300%;height:200%;max-width:none;left:calc(-100% * var(--pose-col));top:calc(-100% * var(--pose-row));object-fit:fill}
+.game-runner.land,.game-runner.fall{left:var(--land-x,50%);top:var(--land-y,7px)}
+.game-runner.jump{animation:platform-jump .72s cubic-bezier(.27,.72,.32,1) both}
+.game-runner.drop{animation:platform-drop .9s cubic-bezier(.23,.73,.42,1) both}
+@keyframes platform-jump{0%{left:50%;top:7px}51%{left:var(--land-x);top:max(0px,calc(var(--land-y) - 53px));transform:rotate(-8deg)}100%{left:var(--land-x);top:var(--land-y);transform:rotate(0)}}
+@keyframes platform-drop{0%{left:50%;top:7px;opacity:1}48%{left:var(--land-x);top:max(0px,calc(var(--land-y) - 45px));transform:rotate(-12deg);opacity:1}100%{left:var(--land-x);top:calc(var(--land-y) + 115px);transform:rotate(50deg);opacity:0}}
+@media(max-width:620px){.feature-layout{grid-template-columns:1fr}.feature-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.feature-icon{min-height:69px}.game-platforms{grid-template-columns:1fr}.game-platforms button{min-height:46px}.game-field{padding-top:98px}.limit-layout{grid-template-columns:1fr}.limit-art img{max-height:180px}}
+@media(prefers-reduced-motion:reduce){.chat-popup,.game-runner.jump,.game-runner.drop{animation:none!important}}
+
+main[data-mode=quiz]{position:relative;isolation:isolate;max-width:none;padding:clamp(14px,2.3vw,30px) clamp(16px,5vw,72px) 20px;min-height:calc(100dvh - 61px);background:#d9e9f5}
+body:has(main[data-mode=quiz]) .shell{max-width:none}
+#quiz-scenery{position:absolute;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+#quiz-scenery img{position:absolute;width:300%;height:auto;min-height:300%;max-width:none;left:calc(-100% * var(--col));top:50%;translate:0 calc(-16.6667% - var(--row) * 33.3333%);object-fit:fill}
+main[data-mode=quiz]::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#fbfdffe6 0%,#f1f8ff73 31%,#ffffff16 56%,#e6f1fbd6 95%);pointer-events:none}
+main[data-mode=quiz] #lesson-area{width:min(100%,1080px);padding-top:0}
+main[data-mode=quiz] #lesson-area h1{display:none}
+main[data-mode=quiz] .lesson-location{background:#ffffffc9;border-radius:999px;padding:5px 12px;margin-bottom:4px;min-height:32px}
+.quiz-intro{display:grid;grid-template-columns:clamp(71px,11vw,137px) minmax(0,1fr);align-items:end;gap:clamp(6px,2vw,20px);max-width:870px;margin:auto}
+.inspector{display:block;width:100%;max-height:170px;object-fit:contain;object-position:bottom;align-self:end;filter:drop-shadow(0 8px 11px #223a5e3c)}
+.quiz-speech{position:relative;border:1px solid #fff;border-radius:19px 19px 19px 5px;background:#fffefaec;padding:clamp(10px,2vw,17px) clamp(12px,2.2vw,24px);align-self:center;box-shadow:0 7px 21px #234a6a2c}
+.quiz-speech::before{content:"";position:absolute;left:-6px;bottom:17px;width:13px;height:13px;background:#fffefa;transform:rotate(45deg);z-index:-1}
+.quiz-speaker{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;color:#a61c38;font-size:13px;font-weight:800;margin-bottom:4px}
+.quiz-speaker button{padding:4px 9px;background:#eff5fc;color:#314b6d;border:1px solid #e0e9f5;border-radius:10px;min-height:29px;font-size:12px;font-weight:650}
+.quiz-speech h2{font-size:clamp(18px,2.65vw,32px);line-height:1.2;margin:0;color:#172a49;text-wrap:pretty}
+.quiz-speech p{font-size:clamp(13px,1.2vw,16px);color:#38516d;margin:6px 0 0;line-height:1.32}
+.quiz-speech .voice-status:empty{display:none}
+.game-field{background:transparent;border-radius:0;overflow:visible;min-height:0;padding:clamp(74px,12vw,135px) clamp(2px,3vw,38px) 12px}
+.game-field::after{display:none}
+.game-platforms{gap:clamp(7px,2.2vw,24px);grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.game-platforms button{
+ --stone:#a7bed9;--light:#e7f1fc;--cap:#fcfdff;--edge:#92a9c3;
+ position:relative;isolation:isolate;min-height:clamp(94px,15vw,174px);display:block;padding:19px 11px 19px;
+ border:1px solid var(--edge);border-radius:26% 26% 11px 11px / 13px 13px 11px 11px;
+ color:#172f51;background:repeating-linear-gradient(90deg,transparent 0 12%,#ffffff39 15%,transparent 18%),linear-gradient(90deg,var(--stone),var(--light) 29%,var(--light) 68%,var(--stone));
+ text-align:center;line-height:1.25;box-shadow:0 6px 0 var(--edge),0 13px 16px #274a7140;font-size:clamp(13px,1.58vw,19px);text-wrap:balance
+}
+.game-platforms button::before{content:"";position:absolute;left:-3px;right:-3px;top:-5px;height:15px;z-index:-1;
+ border:1px solid var(--edge);border-radius:50%;background:var(--cap);box-shadow:0 2px 2px #24496e28}
+.game-platforms button::after{content:"";position:absolute;left:-4px;right:-4px;bottom:-2px;height:12px;z-index:-1;
+ border:1px solid var(--edge);border-radius:15% 15% 27% 27%;background:linear-gradient(var(--light),var(--stone))}
+.game-platforms button:not(:disabled):hover{--light:#fff0f4;--stone:#dfbcc8;--cap:#fff6f8;--edge:#bb7d93;background:repeating-linear-gradient(90deg,transparent 0 12%,#fff6 15%,transparent 18%),linear-gradient(90deg,var(--stone),var(--light) 30%,var(--light) 70%,var(--stone));border-color:var(--edge)}
+.game-platforms button.is-right,.game-platforms button.is-right:hover{--light:#e3faeb;--stone:#93cba9;--cap:#effcf2;--edge:#4f9b79;color:#164a35;background:linear-gradient(90deg,var(--stone),var(--light) 30%,var(--light) 70%,var(--stone));border-color:var(--edge);box-shadow:0 6px 0 var(--edge),0 13px 16px #274a7140}
+.game-platforms button.is-wrong,.game-platforms button.is-wrong:hover{--light:#ffe5ec;--stone:#dca1b2;--cap:#ffeff3;--edge:#a75471;color:#6e1830;background:linear-gradient(90deg,var(--stone),var(--light) 30%,var(--light) 70%,var(--stone));border-color:var(--edge);box-shadow:0 6px 0 var(--edge),0 13px 16px #274a7140}
+.game-platforms button strong{color:#87334a;margin-bottom:6px}
+main[data-mode=quiz] .feedback{background:#fffef4ee;padding:8px 12px;margin:10px 0 0;box-shadow:0 3px 10px #2a4a7222}
+main[data-mode=quiz] .controls{margin-top:12px}
+@media(max-width:680px){
+ .game-platforms{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .game-platforms button{min-height:95px;padding:16px 4px;font-size:13px}
+ .game-platforms.quiz-long{grid-template-columns:minmax(0,1fr)}
+ .game-platforms.quiz-long button{min-height:60px;text-align:left;padding:12px 13px}
+ .quiz-intro{grid-template-columns:61px minmax(0,1fr)}
+}
+
+.object-pin:not(:disabled) .object-icon{isolation:isolate;filter:drop-shadow(0 4px 5px #08254177)}
+.object-pin:not(:disabled) .object-art{animation:object-color 3.1s ease-in-out infinite;filter:saturate(1.17) contrast(1.12)}
+.object-pin:not(:disabled) .object-icon::before{content:"";position:absolute;inset:10%;z-index:-1;border-radius:50%;background:radial-gradient(circle,#ffffffde 12%,#f8c8769e 48%,transparent 73%);animation:object-halo 3.1s ease-in-out infinite}
+.object-pin:hover .object-icon,.object-pin:focus-visible .object-icon{scale:1.12;filter:drop-shadow(0 6px 10px #a337417f)}
+.object-pin .pin-label{border-color:#a3b7ca;color:#112e4d}
+@keyframes object-color{0%,100%{filter:saturate(1.13) contrast(1.12)}50%{filter:saturate(1.37) contrast(1.18) brightness(1.04)}}
+@keyframes object-halo{0%,100%{opacity:.48}50%{opacity:.92}}
+@media(prefers-reduced-motion:reduce){.object-pin .object-icon::before,.object-pin .object-art{animation:none!important}}
+.game-platforms button{
+ --stone:var(--pillar-stone,#d4b69f);--light:var(--pillar-light,#f9eadb);--cap:var(--pillar-cap,#fff5e7);--edge:var(--pillar-edge,#a58371);
+ min-height:clamp(92px,14vw,165px);border-radius:22% 22% 18px 18px / 13px 13px 12px 12px;
+ background:repeating-linear-gradient(90deg,transparent 0 12%,#fff3 15%,transparent 19%),linear-gradient(90deg,var(--stone),var(--light) 29%,var(--light) 68%,var(--stone));
+ box-shadow:0 6px 0 var(--edge),0 12px 15px #27291f36
+}
+.game-platforms button::before{background:linear-gradient(115deg,var(--cap) 40%,var(--light));height:16px}
+.game-platforms button:not(:disabled):hover,.game-platforms button:focus-visible{filter:brightness(1.06);border-color:var(--edge);outline:2px solid #864b61;outline-offset:2px}
+.game-platforms button:not(:disabled):hover{--stone:var(--pillar-stone,#d4b69f);--light:var(--pillar-light,#f9eadb);--cap:var(--pillar-cap,#fff5e7);--edge:var(--pillar-edge,#a58371);background:linear-gradient(90deg,var(--stone),var(--light) 29%,var(--light) 68%,var(--stone))}
+.game-platforms button.is-right,.game-platforms button.is-right:hover{--stone:color-mix(in srgb,var(--pillar-stone) 58%,#8cc196);--light:color-mix(in srgb,var(--pillar-light) 62%,#d6efdc);--cap:color-mix(in srgb,var(--pillar-cap) 63%,#d8f0d9);--edge:#4f8a65;color:#1b4b34;box-shadow:0 6px 0 var(--edge),0 0 14px #66a17247}
+.game-platforms button.is-wrong,.game-platforms button.is-wrong:hover{--stone:color-mix(in srgb,var(--pillar-stone) 56%,#c7807e);--light:color-mix(in srgb,var(--pillar-light) 60%,#ffd7d8);--cap:color-mix(in srgb,var(--pillar-cap) 60%,#ffe2e1);--edge:#a75e65;color:#6e1830}
+.station-train{position:absolute;left:-7%;bottom:-3%;width:54%;height:auto;z-index:0;pointer-events:none;filter:drop-shadow(0 12px 8px #482a2244)}
+.station-travel .station-hero{z-index:1}
+.station-travel .station-train{animation:train-depart 3.45s cubic-bezier(.55,.02,.45,1) both}
+.station-travel .station-hero{animation:board-train 3.45s cubic-bezier(.26,.65,.29,1) both}
+.station-travel .station-board{z-index:2}
+@keyframes board-train{
+ 0%,12%{transform:translate(0,0) rotate(0) scale(1);opacity:1}
+ 34%{transform:translate(15%,-31%) rotate(-8deg) scale(.88);opacity:1}
+ 57%{transform:translate(42%,-14%) rotate(1deg) scale(.50);opacity:1}
+ 65%,100%{transform:translate(42%,-14%) rotate(1deg) scale(.47);opacity:0}
+}
+@keyframes train-depart{0%,64%{transform:translateX(0);opacity:1}100%{transform:translateX(-108%);opacity:1}}
+@media(prefers-reduced-motion:reduce){.station-travel .station-hero,.station-travel .station-train{animation:none!important}}
+
+main[data-mode=feature] #lesson-area{width:min(100%,1060px)}
+main[data-mode=feature] #lesson-area h1{margin-bottom:12px}
+.feature-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:start}
+.feature-grid{grid-template-columns:repeat(7,minmax(0,1fr));align-items:start}
+.feature-icon{min-height:91px;gap:1px;padding:4px 5px 7px;text-align:center;line-height:1.16;border-color:#d0e0ef}
+.feature-icon .object-icon{width:clamp(43px,6.5vw,70px)}
+.feature-layout .feature-instruction{color:#385474;margin:0 0 4px}
+.feature-list{padding:13px 18px 13px 32px;margin:0;column-count:2;column-gap:32px;background:#fff;border:1px solid #e4ecf6}
+.feature-list li{break-inside:avoid;padding:3px 0;font-size:clamp(13px,1.5vw,16px);line-height:1.37}
+#feature-count{font-size:13px;font-weight:700;color:#466180;margin:0}
+@media(max-width:670px){.feature-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.feature-icon{min-height:71px}}
+@media(max-width:480px){.feature-list{column-count:1;padding:10px 14px 10px 27px}}
+.dialogue-stage .call-line.chat-popup{
+ position:absolute;top:var(--say-top,36%);left:var(--say-left,33%);width:max-content!important;max-width:var(--say-width,54%)!important;
+ margin:0;padding:10px 14px;border-radius:16px;transform-origin:0 var(--tail-y,17px);
+}
+.dialogue-stage .call-line.chat-popup::after{bottom:auto;left:-7px;right:auto;top:calc(var(--tail-y,17px) - 7px);border:0;border-left:1px solid #e0ebfa;border-bottom:1px solid #e0ebfa}
+.dialogue-stage .call-line.chat-popup.is-operator{margin:0;transform-origin:100% var(--tail-y,17px)}
+.dialogue-stage .call-line.chat-popup.is-operator::after{left:auto;right:-7px;border:0;border-right:1px solid #e0ebfa;border-top:1px solid #e0ebfa}
+.chat-popup .speech-content{max-height:var(--say-readable,none);overflow:auto;scrollbar-width:thin}
+@media(max-width:530px){.dialogue-stage .call-line.chat-popup{font-size:clamp(11px,3.55vw,15px);padding:7px 9px;line-height:1.24}.dialogue-stage .call-line.chat-popup strong{font-size:11px}}
+.pillar-piece{display:block;position:absolute;overflow:hidden;pointer-events:none}
+.pillar-piece img{position:absolute;max-width:none;width:300%;height:300%;left:calc(-100% * var(--piece-col));top:calc(-100% * var(--piece-row));object-fit:fill}
+.game-platforms button,
+.game-platforms button:not(:disabled):hover,
+.game-platforms button.is-right,.game-platforms button.is-right:hover,
+.game-platforms button.is-wrong,.game-platforms button.is-wrong:hover{
+ border:0;background:transparent;box-shadow:none;filter:none;outline-offset:0
+}
+.game-platforms button{min-height:clamp(104px,16vw,181px);padding:calc(.6vw + 19px) 9% 12px;display:grid;place-items:center;color:#18304d;overflow:visible;position:relative;isolation:isolate}
+.game-platforms button::before,.game-platforms button::after{content:none}
+.game-platforms .pillar-piece{inset:-6px -7% -10%;z-index:-1;filter:drop-shadow(0 10px 11px #33291f4b);transition:filter .2s,scale .2s}
+.game-platforms .pillar-label{display:block;max-width:100%;width:fit-content;background:#fffcf1ee;border-radius:9px;padding:7px 8px;z-index:1;font-weight:750;line-height:1.2;overflow-wrap:anywhere}
+.game-platforms button:hover .pillar-piece,.game-platforms button:focus-visible .pillar-piece{filter:drop-shadow(0 10px 9px #a53f5863);scale:1.035}
+.game-platforms button:focus-visible{outline:none}
+.game-platforms button:focus-visible .pillar-label{outline:2px solid #7c3551;outline-offset:2px}
+.game-platforms button.is-right .pillar-label{background:#e0f4e7;color:#155136}
+.game-platforms button.is-wrong .pillar-label{background:#fde4e9;color:#77182f}
+.game-platforms button.is-right .pillar-piece{filter:drop-shadow(0 7px 8px #31835691)}
+.game-platforms button.is-wrong .pillar-piece{filter:drop-shadow(0 7px 8px #a425578a)}
+.inspector-stand{position:relative;isolation:isolate;align-self:end;padding-bottom:12px}
+.inspector-stand>.inspector{position:relative;z-index:1}
+.inspector-plinth{position:absolute;left:-7%;bottom:-12px;width:114%;height:49px;z-index:0;pointer-events:none}
+.inspector-plinth.sliding{animation:plinth-arrive .72s cubic-bezier(.18,.67,.35,1) both}
+.inspector-plinth .pillar-piece{inset:0;filter:drop-shadow(0 6px 6px #18325642)}
+@keyframes plinth-arrive{from{transform:translateX(-68%);opacity:.12}to{transform:translateX(0);opacity:1}}
+@media(max-width:680px){.game-platforms button{min-height:85px;padding:14px 5px 8px}.game-platforms .pillar-label{padding:5px 4px}.game-platforms.quiz-long .pillar-label{width:94%}.inspector-plinth{height:30px;bottom:-4px}.inspector-stand{padding-bottom:8px}}
+@media(max-width:600px){
+ main[data-mode=faq-full] .dialogue-stage{min-height:0;aspect-ratio:3/2}
+ main[data-mode=faq-full] .call-art img{width:200%;min-width:0;left:calc(var(--col) * -100%);translate:none}
+}
+@media(prefers-reduced-motion:reduce){.inspector-plinth{animation:none!important}}
+/* The entire course runs on the same landscape phone. */
+body{margin:0;background:radial-gradient(ellipse at top,#fff 0%,#e9eff8 72%);padding:clamp(8px,2vw,24px)}
+.course-phone{max-width:1440px;margin:auto;padding:clamp(6px,1vw,13px);border-radius:clamp(23px,4vw,48px);background:linear-gradient(145deg,#52647e 0%,#17253c 22%,#111a2b 76%,#425575 100%);box-shadow:0 18px 55px #1e304a35,inset 0 0 0 1px #ffffff64}
+.course-phone-screen{overflow:hidden;isolation:isolate;border-radius:clamp(17px,3vw,35px);min-height:calc(100svh - 110px);background:#f8faff}
+.course-phone-camera,.course-phone-home{display:block;margin:0 auto;background:#10192a;box-shadow:inset 0 1px 2px #0008,0 1px 0 #ffffff28}
+.course-phone-camera{width:clamp(32px,7vw,90px);height:5px;border-radius:8px;margin-bottom:7px}
+.course-phone-home{width:clamp(62px,14vw,154px);height:4px;border-radius:8px;margin-top:8px;background:#a7b7ca}
+.course-phone-screen>header{padding-inline:clamp(10px,3vw,46px)}
+.course-phone-screen .shell{width:100%}
+.course-finale{grid-column:1/-1;overflow:hidden;border-radius:24px;background:#eaf3ff;box-shadow:0 10px 32px #142b4b16}
+.course-finale-art{min-height:clamp(160px,32vw,420px);background-position:center 54%;background-size:cover}
+.course-finale-copy{padding:clamp(18px,4vw,45px)}
+@media(min-width:700px){.course-finale:not([hidden]){display:grid;grid-template-columns:1.05fr 1fr;align-items:stretch}.course-finale-copy{align-self:center}}
+.course-finale-copy h1{margin:0}
+.course-finale-copy p{max-width:55ch}
+#game-map{padding:clamp(10px,2vw,20px)}
+#game-map .welcome-top{justify-content:space-between;gap:8px}
+#game-map .welcome-top h1{font-size:clamp(26px,4vw,40px)}
+#game-map .map-board{width:min(100%,max(435px,calc((100svh - 285px) * 1.5)))}
+#game-map [hidden]{display:none}
+#game-map .map-board .pin-label{font-size:clamp(10px,1.4vw,15px)}
+.course-finale-art{position:relative;background-position:32% center;isolation:isolate}
+.course-finale-art .station-hero{left:50%;bottom:2%;width:min(90%,315px);z-index:0}
+.course-finale-art .station-hero img{max-width:none}
+#completion-status{margin:0}
+#completion-status:not(:empty){margin-block:10px;font-size:.95rem}
+.practice-check{margin-top:1rem;padding:1rem;border-radius:18px;background:#f8fbff}
+.practice-check blockquote{margin:0 0 .45em;font-size:1.14em;font-weight:700}
+.practice-check p:last-child{margin-bottom:0}
+.practice-check label{display:flex;gap:.6rem;align-items:baseline;font-weight:650}
+.practice-check input{accent-color:#bd173a}
+@media(max-width:520px){#game-map .map-board .pin-label{max-width:114px;white-space:normal}}
+@media(max-width:560px){body{padding:5px}.course-phone{padding:5px}.course-phone-screen{min-height:calc(100svh - 42px)}}
+</style>
+<div class="course-phone">
+<span class="course-phone-camera" aria-hidden="true"></span>
+<div class="course-phone-screen">
+<header><strong>АЗС ЛУКОЙЛ</strong><div class="worldbar"><button id="map-toggle" type="button" aria-controls="game-map" aria-expanded="false">Карта курса</button><button id="fullscreen" type="button">Во весь экран</button><details id="course-settings"><summary>Настройки</summary><div><label><input type="checkbox" id="motion-setting"> Анимация</label><label><input type="checkbox" id="sound-setting"> Звуки обратной связи</label><label><input type="checkbox" id="voice-setting"> Озвучка проверяющего</label><span id="settings-status" role="status"></span><button id="reset-progress" class="secondary" type="button">Сбросить прогресс</button><details class="kb"><summary>Настроить ссылку на БЗ</summary><form class="form" id="config"><label>Адрес вашей Базы знаний<input id="kbUrl" type="url" placeholder="https://…" required></label><button class="secondary">Сохранить ссылку</button><span id="saved" role="status"></span></form></details></div></details><span id="status" aria-live="polite"></span></div></header>
+<progress id="progress" value="0" max="12" aria-label="Пройдено этапов"></progress>
+<div class="shell">
+<main data-view="welcome">
+<div id="quiz-scenery" hidden aria-hidden="true"></div>
+<section class="game-map" id="game-map" aria-labelledby="welcome-title">
+<div class="welcome-top"><div><p class="meta">60 минут с тренером</p><h1 id="welcome-title" tabindex="-1">Лукошка в мире смартфона</h1></div><button class="secondary" id="resume-course" type="button" hidden>Продолжить курс</button></div>
+<p class="route-status" id="route-status" aria-live="polite"></p><div class="map-board" id="map-board" aria-label="Интерактивная карта локаций"></div>
+</section>
+<section hidden id="course-finale" class="course-finale" aria-labelledby="finale-title">
+<div id="finale-art" class="course-finale-art" aria-hidden="true"></div>
+<div class="course-finale-copy"><h1 id="finale-title" tabindex="-1">Маршрут завершён!</h1>
+<p>Спасибо за путешествие с Лукошкой. Теперь вы можете провести клиента по приложению и сверить тему и подтему обращения в Базе знаний.</p>
+<p id="finale-result"></p><div class="trainer-actions"><button id="finale-map" class="primary" type="button">К карте курса</button><button id="finale-checklist" class="secondary" type="button">К чек-листу</button></div></div>
+</section>
+<section id="location-view" aria-labelledby="location-title" hidden>
+<div class="location-head"><div><p class="meta">Локация</p><h1 id="location-title" tabindex="-1"></h1></div><button id="location-back" class="secondary" type="button">← К карте</button></div>
+<div class="location-stage" id="location-stage"><div class="location-scene" id="location-scene" aria-hidden="true"></div><div class="location-themes" id="location-themes" aria-label="Темы локации"></div></div>
+</section>
+<section id="world-device" aria-label="Игровой смартфон">
+<div class="console"><div class="world-display"><div class="world-viewport" id="world-viewport" aria-hidden="true"><div id="world-scene" class="world-scene"></div><div id="world-hero"></div></div><div class="device-demo" id="device-demo" hidden></div><figure class="dialogue-stage" id="dialogue-stage" hidden></figure></div></div></section>
+<figure id="station-scene" hidden aria-label="Станционное табло"></figure>
+<div id="lesson-area"><button class="secondary lesson-location" id="lesson-location" type="button">← К локации</button><p class="meta" id="meta"></p><h1 id="title" tabindex="-1"></h1><section class="panel" id="panel"></section><p id="completion-status" role="status"></p>
+<div class="controls"><button class="secondary" id="prev">Назад</button><button type="button" id="hint-open" class="secondary">Подсказка</button><button id="lab-next-case" class="secondary" type="button" hidden>Следующий вопрос</button><button id="lab-wrap" class="secondary" type="button" hidden>К итогам блока</button><div id="case-controls" class="controls" hidden></div><button class="primary" id="next">Продолжить</button></div>
+</div></main></div></div><span class="course-phone-home" aria-hidden="true"></span></div>
+<dialog id="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Начать курс заново?</h2><p>Отметки прохождения, ответы в тестах и чек-лист будут сброшены. Учебные записи и настройки сохранятся.</p><div class="trainer-actions"><button id="reset-cancel" class="secondary" type="button">Отмена</button><button id="reset-confirm" class="primary" type="button">Сбросить прогресс</button></div></dialog><dialog id="course-hint" aria-labelledby="hint-title"><h2 id="hint-title">Подсказка Лукошки</h2><p id="hint-text"></p><button id="hint-close" type="button" class="secondary">Закрыть</button></dialog>
+<dialog id="screen-zoom" aria-labelledby="zoom-title"><header><strong id="zoom-title">Экран смартфона</strong><button id="zoom-close" type="button" class="secondary">Закрыть</button></header><div id="zoom-content"></div></dialog>
+<script id="course-data" type="application/json">{"lessons": [["Вступление", "6 мин", "С чего начинается помощь", "Прежде чем подсказывать маршрут, выясним, что видит клиент.", ["Какими мобильными приложениями вы пользуетесь чаще всего?", "Какие функции обычно ищете в приложении в первую очередь?", "Что нам нужно освоить сегодня, чтобы уверенно сопровождать клиента в МП — от поиска нужной функции до правильной фиксации обращения?"], [[3, "Главная МП"]], "Кому клиент доверит решение?", "«Здравствуйте! Я открыл приложение ЛУКОЙЛ, хотел посмотреть свои баллы, но не могу найти нужный раздел. Помогите, пожалуйста».", ["В приложении есть раздел с информацией о баллах. Посмотрите внимательнее, он должен быть на главном экране.", "Давайте разберёмся вместе. Подскажите, пожалуйста, что сейчас отображается на экране вашего телефона?", "Попробуйте закрыть приложение и открыть его снова. Возможно, информация появится."], 1, "Почему вы выбрали этого оператора? Достаточно ли знать функции приложения? Что произойдёт, если давать инструкцию, не выяснив, какой экран видит клиент?"], ["Установка и версия", "3 мин", "Найдите приложение и проверьте версию", "На Android откройте RuStore и найдите «АЗС ЛУКОЙЛ». Установите приложение или проверьте, доступно ли обновление. Откройте «Меню → Настройки → О приложении», чтобы узнать установленную версию.", ["Вопрос группе. Какая сейчас актуальная версия указана у нас в статье в Базе знаний? Откройте статью и назовите версию."], [[108, "Меню"], [110, "Настройки"], [112, "О приложении"]], "Где сверяем рекомендованную версию?", "Откройте «О приложении» у себя и назовите, где проверить рекомендацию.", ["В Базе знаний", "На старом скриншоте", "На экране QR-кода"], 0, "«О приложении» показывает установленную версию. Рекомендацию проверяем в действующей БЗ."], ["Авторизация", "5 мин", "Вход и выбор карты", "Владелец вводит номер телефона и шестизначный код из СМС, затем выбирает действующую карту. Если карт нет, приложение предлагает создание виртуальной карты. Для упрощённой регистрации завершаем анкету и согласия. Для другой пластиковой или ко-бренд карты используем «Добавить карту»; карта на другом номере по этому маршруту не подключится.", ["На первом запуске покажите подсказки, выбор региона и запрос геопозиции. Для упрощённой регистрации откройте актуальную статью БЗ и экран анкеты."], [[7, "Телефон"], [9, "СМС"], [11, "Выбор карты"], [20, "Анкета"], [28, "Другая карта"]], "На номере уже есть действующая карта. Что дальше?", "Вы на экране со списком привязанных карт.", ["Создать новую виртуальную", "Выбрать нужную карту и нажать «Далее»", "Открыть «Способы оплаты»"], 1, "При наличии карты выбираем её из списка. Код из СМС вводит сам владелец."], ["Главная и меню", "5 мин", "Пять кнопок Android", "На главной видны уровень, баланс, истории, накопления или активные купоны, если они доступны. Последовательно откройте каждую кнопку нижней панели, затем пройдите пункты меню.", ["Выбор города/региона · Акции · Купоны · Промокоды · Баллы от партнёров · История операций · Новости · Опросы · Пожертвовать баллы · Подобрать масло · Рассчитать выбросы CO₂ · Настройки · О компании · О приложении · Помощь.", "Откройте карточку АЗС, раскройте топливо и цены. Покажите поле промокода, оценку визита в истории и каналы поддержки."], [[3, "Главная"], [114, "Заправиться"], [61, "QR-код"], [160, "Карта АЗС"], [65, "Меню"], [67, "Регион"], [162, "Промокоды"], [190, "Оценка визита"], [99, "Помощь"], [204, "Акции"], [55, "Купоны"], [43, "Баллы и детали"], [226, "История операций"]], "Где посмотреть цену за литр?", "Назовите путь с главной и проверьте себя.", ["Меню → История операций", "Карта АЗС → карточка станции → топливо и цены", "QR-код → баланс"], 1, "Цены видны в карточке выбранной АЗС. Найдите также фильтры и кнопку маршрута."], ["Настройки", "3 мин", "Управление профилем", "Откройте «Меню → Настройки». Покажите профиль, карту лояльности, способы оплаты, уведомления, оформление и раздел безопасности.", ["Имя открывает редактирование доступных полей. В безопасности покажите подключённые устройства и пункт удаления учётной записи. Остановите демонстрацию до подтверждения."], [[73, "Профиль"], [77, "Карты"], [88, "Устройства"], [183, "Отзыв данных"]], "Куда нажать для управления картой лояльности?", "Откройте настройки на своём устройстве.", ["На номер карты в настройках", "На оформление", "На новости"], 0, "В настройках номер карты открывает список подключённых карт и доступные действия."], ["Купоны", "2 мин", "Активный купон и архив", "Откройте «Меню → Купоны». Покажите активный купон, срок и способ предъявления. Переключитесь в архив.", [], [[55, "Активные"], [57, "Купон"], [59, "Архив"]], "Где искать использованный купон?", "Откройте раздел и найдите нужную вкладку.", ["В истории операций", "В активных купонах", "В архиве купонов"], 2, "Использованные купоны находятся в архиве. На активном купоне найдите срок и способ предъявления."], ["Карта лояльности", "4 мин", "Баллы, период и QR-код", "Нажатие на карту с главной открывает расчётный период. Нажатие на баланс открывает детали. QR-код лояльности находится на нижней панели. Один QR-код действует на одну покупку; если код не сработал, покажите «Получить новый код».", ["График сгорания доступен, если оно ожидается в ближайшие 30 дней. История операций доступна через меню. «Сменить» выбирает уже подключённую карту, а «Настройки → номер карты → Добавить карту» открывает подключение другой."], [[39, "Главная"], [41, "Расчётный период"], [43, "Детали карты"], [61, "QR-код"], [45, "График сгорания"], [226, "История операций"]], "Что открывает детали карты?", "Вернитесь на главную и найдите правильную область.", ["Нажатие на баланс", "Выбор региона", "Кнопка «Сменить»"], 0, "Нажатие на баланс открывает детали. Нажатие на карту открывает расчётный период."], ["Оплата", "7 мин", "Три сценария оплаты", "LUK Pay работает на кассе по QR-коду лояльности при привязанной карте и включённой быстрой оплате. Покажите «Настройки → Способы оплаты». В предоплате топливо оплачивают до налива. При постоплате проверяют данные уже выполненной заправки и переходят к оплате.", ["Покажите АЗС, колонку, выбор суммы или литров и экран оплаты. В постоплате найдите выбор способа оплаты, например СБП или банковскую карту."], [[97, "LUK Pay"], [114, "Выбор АЗС"], [148, "Предоплата"], [128, "Постоплата"], [130, "Способ оплаты"]], "Что отличает предоплату?", "Сравните два экрана заправки.", ["Оплата после налива", "Оплата до налива", "На кассе обязательно сканируют QR"], 1, "При предоплате сначала выбирают параметры и оплачивают, затем начинается налив."], ["Фиксация по БЗ", "6 мин", "Найдите тему и подтему в БЗ", "Выясните цель клиента и результат консультации. Откройте подходящую статью БЗ, найдите указание по фиксации и перенесите тему и подтему в учебную форму.", ["Покажите поиск «скачать / обновить приложение». В выгрузке указано «Сайт/МП → Мобильное приложение (конс)». В учебной записи: клиент нашёл карточку в RuStore, обновление пока не подтверждено."], [[108, "Вход в настройки"], [112, "Установленная версия"]], "Консультация по СМС", "Клиент на экране авторизации. СМС не пришло. Ему объяснили, как запросить код повторно и что проверить. Найдите статью и основание для фиксации.", [], 0, "В выгрузке раздел «Не приходит код СМС» указывает тему «САЙТ/МП» и подтему «Код СМС (конс)». Сверьте формулировки и условие с текущей БЗ."], ["Ошибки", "7 мин", "От экрана ошибки к следующему шагу", "Уточните платформу, версию, экран, шаг, точный текст и что уже пробовали. Найдите статью БЗ для этого случая.", ["СМС: повторный запрос, проверка связи и фильтров. Карта уже подключена: открепление по регламенту и повторный вход. Лимит устройств: объясните последствия отвязки. Блокировка: проверьте статус и маршрут разблокировки.", "При ошибке привязки банковской карты клиент сам сверяет данные в приложении банка. При ошибке оплаты топлива зафиксируйте точный этап. При аварийных работах откройте действующее сообщение в БЗ и проверьте условия использования QR офлайн."], [[9, "СМС"], [34, "Лимит устройств"], [36, "Подтверждение отвязки"], [128, "Оплата заправки"], [97, "Способы оплаты"]], "Ошибка после нажатия «Оплатить»", "Клиент уже заправился; сообщение появилось при оплате в МП. Найдите сценарий в БЗ.", [], 0, "В выгрузке для ошибки оплаты заправки указан запрос «Оплата в МП (запрос)». В записи нужны платформа, версия, шаг и описание ошибки. Тему и положение в классификаторе сверьте в действующей БЗ."], ["Вопросы и ответы", "2 мин", "Ответьте по экрану", "Соберите вопросы в чате. На вопрос о функции покажите маршрут, на вопрос о фиксации откройте нужную статью БЗ.", ["Резервные вопросы: где установленная версия; почему нельзя создать вторую виртуальную карту; где использованный купон."], [[112, "Версия"], [11, "Выбор карты"], [59, "Архив"]], "Клиент нашёл «О приложении». Что он увидит?", "Попросите одного участника повторить путь до страницы.", ["Установленную версию приложения", "Все подключённые устройства", "Архив купонов"], 0, "Чтобы проверить рекомендованную версию, дополнительно откройте БЗ."], ["Комплексная практика", "10 мин", "Учебный звонок и фиксация", "Работайте в тройках: клиент, оператор и наблюдатель. Клиент читает первую реплику, подробности сообщает по запросу. Оператор проводит диалог и фиксирует результат. Наблюдатель сверяет тему и подтему по БЗ.", ["50–51 мин — распределить роли; 51–55 — звонок и запись; 55–58 — разбор; 58–60 — индивидуально написать первый вопрос, действие и фиксацию для ошибки оплаты.", "Чек-лист: определили платформу и экран; дали маршрут или диагностический шаг; подтвердили результат или следующий шаг; нашли тему и подтему в БЗ; записали факты и итог. Зачёт — четыре из пяти при верной категории."], [[3, "Главная"], [9, "СМС"], [128, "Оплата заправки"]], "Зафиксируйте выбранный случай", "После звонка найдите указание в БЗ и заполните поля.", [], 0, "Сверьте запись с условиями статьи и прочитайте результат коллеге. Для ошибки постоплаты найдите сценарий «Оплата в МП (запрос)»; для СМС примените условие оформления из БЗ; поиск баллов фиксируйте по действующему сценарию консультации."]], "assets": {"3": "assets/screens/screen-3.webp", "7": "assets/screens/screen-7.webp", "9": "assets/screens/screen-9.webp", "11": "assets/screens/screen-11.webp", "20": "assets/screens/screen-20.webp", "28": "assets/screens/screen-28.webp", "34": "assets/screens/screen-34.webp", "36": "assets/screens/screen-36.webp", "39": "assets/screens/screen-39.webp", "41": "assets/screens/screen-41.webp", "43": "assets/screens/screen-43.webp", "45": "assets/screens/screen-45.webp", "55": "assets/screens/screen-55.webp", "57": "assets/screens/screen-57.webp", "59": "assets/screens/screen-59.webp", "61": "assets/screens/screen-61.webp", "65": "assets/screens/screen-65.webp", "67": "assets/screens/screen-67.webp", "73": "assets/screens/screen-73.webp", "77": "assets/screens/screen-77.webp", "88": "assets/screens/screen-88.webp", "97": "assets/screens/screen-97.webp", "99": "assets/screens/screen-99.webp", "108": "assets/screens/screen-108.webp", "110": "assets/screens/screen-110.webp", "112": "assets/screens/screen-112.webp", "114": "assets/screens/screen-114.webp", "128": "assets/screens/screen-128.webp", "130": "assets/screens/screen-130.webp", "148": "assets/screens/screen-148.webp", "160": "assets/screens/screen-160.webp", "162": "assets/screens/screen-162.webp", "183": "assets/screens/screen-183.webp", "190": "assets/screens/screen-190.webp", "204": "assets/screens/screen-204.webp", "226": "assets/screens/screen-226.webp"}, "faq": [{"question": "Как получить карту программы лояльности", "answer": ["Виртуальную карту можно бесплатно создать в мобильном приложении «АЗС ЛУКОЙЛ».", "С 01.01.2025 пластиковые карты лояльности не выпускаются."], "page": 1, "scene": 1}, {"question": "Как создать виртуальную карту? (новый пользователь)", "answer": ["Если на ваш номер телефона уже зарегистрирована одна и более карт, создание новой виртуальной карты будет недоступно. В этом случае пройдите авторизацию по номеру телефона, который необходимо будет подтвердить с помощью кода из СМС.", "После авторизации приложение отобразит список всех зарегистрированных карт. Выберите одну, которая будет подключена в приложении.", "Если к вашему номеру телефона еще не привязана ни одна карта лояльности, приложение предложит создать новую виртуальную карту.", "1. Нажмите кнопку «Создать новую виртуальную карту».", "2. Заполните необходимые поля.", "3. Ознакомьтесь с условиями участия в программе лояльности «Заправься выгодой» и примите их.", "4. Ознакомьтесь с Политикой конфиденциальности и дайте согласие на обработку персональных данных", "Готово! Ваша виртуальная карта создана и подключена в приложении.", "Важно: виртуальная карта представлена в виде QR-кода, доступна на главном экране мобильного приложения и является полным цифровым аналогом пластиковой карты."], "page": 1, "scene": 1}, {"question": "Как зарегистрировать пластиковую карту?", "answer": ["После того, как вы получили пластиковую карту, ее необходимо зарегистрировать. Накопить и потратить баллы можно только после регистрации карты.", "Для регистрации пластиковой карты откройте мобильное приложение и выполните авторизацию по вашему номеру телефона с подтверждением по коду из СМС. Если к вашему номеру телефона еще не привязана ни одна карта лояльности, приложение предложит создать виртуальную карту или зарегистрировать пластиковую карту. Чтобы зарегистрировать пластиковую карту выполните пошагово следующие действия:", "1. Нажмите «Войти по номеру карты».", "2. Введите номер карты.", "3. Заполните поля.", "4. Ознакомьтесь с условиями участия в программе лояльности «Заправься выгодой» и примите их.", "5. Ознакомьтесь с Политикой конфиденциальности и дайте согласие на обработку персональных данных.", "Готово! Ваша виртуальная карта создана и подключена в приложении. Теперь вы можете использовать QR-код подключенной карты для накопления и списания баллов. Важно: QR-код является полным цифровым аналогом пластиковой карты.", "Если на ваш номер телефона уже зарегистрирована одна или несколько карт, то после авторизации приложение отобразит список всех прикрепленных к номеру телефона карт. Выберите карту, которая будет подключена в приложении."], "page": 2, "scene": 1}, {"question": "Как подключить дополнительную карту в мобильном приложении?", "answer": ["Для участия в программе лояльности достаточно одной карты для накопления и списания баллов.", "В случае, если вам необходима дополнительная пластиковая карта, вы можете подключить ее в приложении.", "1. Откройте мобильное приложение.", "2. Выполните авторизацию по вашему номеру телефона с подтверждением входа с помощью кода из СМС – приложение отобразит список всех карт, прикрепленных к вашему номеру телефона.", "3. Выберите карту, которая будет подключена в приложении.", "*В случае, если необходимо зарегистрировать дополнительную пластиковую карту смотрите в разделе «Как зарегистрировать пластиковую карту»."], "page": 2, "scene": 1}, {"question": "Как пользоваться виртуальной картой?", "answer": ["1. Предъявляйте QR-код виртуальной карты при оплате на кассе АЗС «ЛУКОЙЛ». Для этого откройте мобильное приложение и нажмите на «QR-код» в нижней части главного экрана. Откроется страница с виртуальной картой в виде QR-кода, который необходимо предъявить при оплате на кассе АЗС.", "2. Заправляйтесь из мобильного приложения не выходя из автомобиля. Подробную информацию о том, как использовать виртуальную карту для бесконтактной заправки и оплаты топлива, смотрите в разделе «Заправка и оплата из мобильного приложения».", "Баллы за бесконтактную заправку начисляются в соответствии с вашим уровнем в программе лояльности. Рекомендуем пользоваться этим сервисом на автоматических АЗС для получения баллов, поскольку терминалы для считывания QR-кода могут быть доступны не на всех автоматических станциях."], "page": 3, "scene": 0}, {"question": "Что делать, если достигнут лимит подключения карт?", "answer": ["Вы можете подключить вашу карту не более, чем к 4-м мобильным устройствам.", "Лимит подключения карт на одно устройство – 3 карты.", "Оператору необходимо пройти по ссылке http://10.3.0.33/mp_untie.php, ввести номер карты Клиента и кликнуть на кнопку «Убрать привязку карт МП».", "Сообщить клиенту: Ваша карта отключена от всех устройств. Необходимо повторно пройти авторизацию по номеру телефона в мобильном приложении.", "Фиксация обращения: тема «САЙТ/МП», подтема «Откреп.карты из МП (конс.)»"], "page": 3, "scene": 2}, {"question": "Что делать, если карта утеряна?", "answer": ["Сообщить клиенту: Для блокировки карты уточните, пожалуйста, ФИО (полностью), дату рождения и номер телефона, к которому привязана карта.", "клиент идентифицирован, ДАЛЕЕ ПРОИЗВЕСТИ БЛОКИРОВКУ КАРТЫ", "Ваша карта заблокирована.", "Рекомендуем создать новую виртуальную карту в мобильном приложении «АЗС ЛУКОЙЛ». Затем обратиться на Горячую линию для переноса персональных данных, уровня и бонусных баллов на новую карту.", "С 01.01.2025 пластиковые карты лояльности не выпускаются."], "page": 4, "scene": 2}, {"question": "Что такое баллы и для чего они нужны?", "answer": ["Балл – подтверждение права участника программы лояльности на получение скидки. Каждый балл подтверждает право на получение скидки в размере 1 рубля при покупке топлива и товаров на АЗС «ЛУКОЙЛ».", "Баллы начисляются за каждые 100 рублей, потраченных с использованием карты лояльности. Количество начисляемых баллов зависит от вашего уровня в программе: «Бронза», «Серебро», «Золото», «Платина» или «VIP»."], "page": 4, "scene": 0}, {"question": "Как получить баллы?", "answer": ["Для начисления баллов предъявляйте оператору карту лояльности ДО ОПЛАТЫ топлива и товаров на АЗС «ЛУКОЙЛ». Если на вашем счете достаточно баллов и вы хотите использовать их при оплате – общая сумма покупки может обойтись вам всего в 1 рубль.", "Баллы начисляются на вашу карту автоматически в срок не позднее 14 рабочих дней с момента совершения покупки. Обратите внимание, что в рамках Акций может быть предусмотрен иной срок начисления баллов.", "(добавить гиперссылку).", "За приглашение друзей в программу лояльности вы можете получить дополнительные баллы.", "• Нажмите на изображение карты в нижней части главного экрана.", "• Нажмите на изображение карты под QR-кодом, чтобы перейти в раздел «Детали карты».", "• Перейдите в раздел «Как получить баллы» в верхней части экрана.", "• Посмотрите, какое количество балов за приглашение друга предусматривает каждый уровень в программе лояльности, и при необходимости нажмите на кнопку «Пригласить друга».", "Получайте еще больше баллов, совершая покупки у партнеров программы лояльности в разделах «Сервисы с кешбэком» и «Баллы от партнеров» мобильного приложения."], "page": 5, "scene": 0}, {"question": "Где посмотреть количество баллов?", "answer": ["Количество накопленных баллов отображено в верхней части главного экрана мобильного приложения. Баланс баллов вы также можете увидеть над QR-кодом вашей карты."], "page": 5, "scene": 0}, {"question": "Как потратить накопленные баллы?", "answer": ["Вы можете потратить накопленные баллы при оплате топлива и товаров на АЗС «ЛУКОЙЛ». До оплаты на кассе сообщите оператору о желании использовать баллы для оплаты покупки и предъявите зарегистрированную карту.", "Товары-исключения нельзя оплатить с использованием баллов.", "Обратите внимание, что баллы не имеют натурального выражения и не предоставляют право получения их в денежном эквиваленте.", "Зарегистрируйте карту для использования баллов. Подробнее о регистрации см. раздел «Карта лояльности»."], "page": 5, "scene": 0}, {"question": "Сгорают ли баллы?", "answer": ["Срок действия балла равен 12 месяцам с момента его предоставления. Баллы, неиспользованные в течение срока их действия, сгорают. При оплате с использованием баллов в первую очередь списываются баллы с наименьшим сроком действия. В рамках некоторых акций могут начисляться акционные баллы с иным сроком действия.", "Для того, чтобы увидеть график сгорания баллов, нажмите на соответствующую иконку на главном экране мобильного приложения."], "page": 6, "scene": 0}, {"question": "Почему не растёт уровень?", "answer": ["Проверьте, выполнили ли вы все условия для перехода на следующий уровень. Например, для перехода на уровень «Золото», помимо покупок топлива и товаров, требуется добавить вашу карту в мобильное приложение и пользоваться им не менее 1 раза за расчетный период. Для уровней «Платина» и «VIP» в части топлива учитываются покупки только топлива под брендом «ЭКТО» или СУГ."], "page": 6, "scene": 0}, {"question": "Как работает заправка из мобильного приложения?", "answer": ["Функция «Заправиться» позволяет вам заправить автомобиль без необходимости посещать здание АЗС или подходить к окну для оплаты.", "Автозаправочные станции могут работать в режиме «Предоплата» и «Постоплата». Мобильное приложение автоматически определит, какой тип оплаты доступен на данной АЗС, и подскажет порядок действий.", "См. также ответ на вопрос «Как воспользоваться функцией «Заправиться»?».", "Оплата происходит в мобильном приложении с помощью банковских карт. Оплата наличными недоступна."], "page": 6, "scene": 3}, {"question": "Как воспользоваться функцией «Заправиться»?", "answer": ["1. На главном экране в нижнем меню выберите раздел «Заправиться».", "2. Убедитесь, что вы находитесь на выбранной мобильным приложением АЗС. Автоматический выбор АЗС доступен, если вы разрешили мобильному приложению доступ к геолокации. Приложение автоматически выбирает ту АЗС, к которой вы находитесь ближе всего. Если автоматический выбор АЗС неактивен, выберите АЗС самостоятельно на карте или с помощью поиска.", "3. После выбора АЗС нажмите кнопку «Заправиться». Если кнопка «Заправиться» неактивна, то заправка из мобильного приложения на данной АЗС недоступна.", "4. Введите номер колонки, возле который вы находитесь.", "5. Вставьте топливораздаточный пистолет в бак автомобиля.", "6. Если АЗС работает в режиме предоплаты, в приложении отобразится экран с возможностью указать количество литров или сумму, на которую вы хотите заправить автомобиль. Укажите необходимое количество литров или сумму и оплатите заправку.", "7. Если АЗС работает в режиме постоплаты, на экране мобильного приложения появится соответствующая надпись. Сообщите сотруднику АЗС, на какую сумму или количество литров вы хотите заправить автомобиль, или самостоятельно начните налив, контролируя необходимое вам количество топлива самостоятельно.", "8. Дождитесь окончания заправки.", "9. Проверьте корректность данных заправки, которые отобразятся в мобильном приложении. Если АЗС работает в режиме постоплаты, то вам будет доступна кнопка «Оплатить заправку». Произведите оплату с помощью банковской карты или одной из предложенных платежных систем.", "10. При возникновении проблем обращайтесь к оператору АЗС."], "page": 7, "scene": 3}, {"question": "Как оплатить заправку из мобильного приложения?", "answer": ["Заправку можно оплатить с помощью банковской карты. К оплате принимаются карты платежных систем Visa, Visa Electron, MasterCard, MasterCard Electronic, Maestro, МИР. Также вы можете воспользоваться оплатой через СБП."], "page": 7, "scene": 3}, {"question": "Получу ли я баллы за оплату топлива из мобильного приложения?", "answer": ["Да, если вы добавили карту в мобильное приложение. Карту можно добавить заранее или в процессе оплаты"], "page": 7, "scene": 3}, {"question": "Что делать, если я выбрал не свою колонку?", "answer": ["Если оплата уже произведена, обратитесь к оператору АЗС за помощью."], "page": 8, "scene": 3}, {"question": "Что такое купон?", "answer": ["Купон – специальный QR-код в разделе «Купоны» мобильного приложения, предоставляющий вам право на скидку или другие привилегии при его предъявлении на кассе АЗС."], "page": 8, "scene": 0}, {"question": "Как получить купон?", "answer": ["Купоны предоставляются в качестве поощрения за участие в некоторых акциях"], "page": 8, "scene": 0}, {"question": "Я пытаюсь создать новую виртуальную карту, хотя у меня есть уже карта", "answer": ["Для усиления мер безопасности к одному номеру мобильного телефона может быть привязана только одна виртуальная карта. Если у вас есть только пластиковая карта лояльности, вы можете перевести её в виртуальный формат и подключить карту к мобильному приложению «АЗС ЛУКОЙЛ». Если у вас есть и пластиковая и виртуальная карта, оформление новой виртуальной карты будет недоступно."], "page": 8, "scene": 1}, {"question": "Почему об этом ничего не сказано в правилах программы лояльности?", "answer": ["Согласно правилам программы лояльности Оператор вправе изменить порядок авторизации. В связи с необходимостью повышения уровня безопасности личных данных и баллов участников программы лояльности были введены дополнительные ограничения."], "page": 8, "scene": 2}, {"question": "У меня уже есть 2-3 карты, почему только сейчас новые правила?", "answer": ["Согласно правилам программы лояльности Оператор вправе изменить порядок авторизации. В связи с необходимостью повышения уровня безопасности личных данных и баллов участников программы лояльности были введены дополнительные ограничения."], "page": 8, "scene": 2}, {"question": "Как же мне тогда завести карту для родственника?", "answer": ["Чтобы оформить новую виртуальную карту, например, для родственника, скачайте мобильное приложение на его мобильное устройство, введите номер его телефона, зарегистрируйтесь в программе лояльности и создайте виртуальную карту."], "page": 8, "scene": 1}, {"question": "Версия устройства Android ниже 8 / iOS ниже 13. Что делать?", "answer": ["Если Вы хотите получить пластиковую карту лояльности, рекомендуем воспользоваться предложением нашего банка-партнера. Ко-бренд карты сочетают в себе как привилегии Программы лояльности «Заправься выгодой», так и преимущества банковских карт, предоставляя дополнительные преимущества за обычные покупки вне АЗС и дополнительные баллы за покупки на АЗС от банка"], "page": 8, "scene": 2}, {"question": "Когда мобильное приложение появится в RuStore (Рустор)?", "answer": ["Публикация мобильного приложения АЗС \"ЛУКОЙЛ\" в маркете \"RuStore\" планируется в ближайшее время."], "page": 8, "scene": 1}, {"question": "Почему убрали категории фирменная АЗС или франшиза в МП?", "answer": ["На каждой АЗС «ЛУКОЙЛ» вы можете заправиться качественным топливом и оценить высокий уровень обслуживания. Информация об актуальных акциях и список АЗС, принимающих карты программы лояльности «Заправься выгодой», размещены на https://auto.lukoil.ru"], "page": 8, "scene": 0}, {"question": "Возможно ли добавить дополнительную карту лояльности в Личном кабинете? (ЛК на сайте)", "answer": ["В личном кабинете на сайте https://customer.licard.ru можно подключить и просматривать только одну карту лояльности.", "На данный момент веб-версия не является полноценной альтернативой мобильному приложению. Сформировать QR-код для предъявления Вашей карты лояльности на кассе АЗС невозможно."], "page": 9, "scene": 1}, {"question": "Почему запрещен скриншот QR кода?", "answer": ["Запрет на скриншот экрана с QR-кодом карты лояльности внедрен для защиты ваших бонусных баллов"], "page": 9, "scene": 2}], "voices": {"0-full": "assets/voice/0-full.wav", "0-question": "assets/voice/0-question.wav", "1-full": "assets/voice/1-full.wav", "10-full": "assets/voice/10-full.wav", "2-full": "assets/voice/2-full.wav", "3-full": "assets/voice/3-full.wav", "4-full": "assets/voice/4-full.wav", "5-full": "assets/voice/5-full.wav", "6-full": "assets/voice/6-full.wav", "7-full": "assets/voice/7-full.wav"}, "references": {"character": "assets/lukoshka/poses.webp", "map": "assets/world/map.webp", "scenes": "assets/world/scenes.webp", "calls": "assets/characters/dialogue-scenes.webp", "objects": "assets/world/topic-objects.webp", "station": "assets/world/station.webp", "train": "assets/world/train.webp", "quiz": "assets/world/game-levels.webp", "inspector": "assets/characters/inspector.webp", "pillars": "assets/world/pedestals.webp"}}</script>
+<script>
+"use strict";
+const {lessons,assets,references,faq,voices}=JSON.parse(document.getElementById('course-data').textContent);
+const $=id=>document.getElementById(id);
+const key='azs-lukoil-course-v1';
+const missions=[
+ ['Входящий звонок','Я Лукошка. Проведу вас по миру смартфона. Сначала послушаем звонок и решим, чего ждёт клиент.','Вот главная: запомните, сколько разных подсказок здесь можно дать, даже не зная, что видит клиент.','Звонок на линии. Послушайте клиента и выберите, кому доверите разговор.'],
+ ['Магазин и версия','Чтобы попасть в приложение, нам нужны две точки маршрута: магазин и экран версии.','Проведите меня от меню до экрана «О приложении».','Мы нашли установленную версию. А какая версия сейчас указана в Базе знаний?'],
+ ['Вход в приложение','За дверью входа могут быть разные экраны. Выясним, что увидит человек с картой и без неё.','Пройдите со мной экраны от номера телефона до выбора карты.','На телефоне список карт. Какой следующий шаг вы предложите?'],
+ ['Панель смартфона','Перед нами развилка. Откроем каждую кнопку и найдём путь обратно.','Нажимайте на нижнюю панель прямо на экране смартфона.','Найдите, где посмотреть цену топлива на конкретной АЗС.'],
+ ['Настройки','Откроем настройки и посмотрим, какие данные и функции можно менять здесь.','Найдите профиль, карты и подключённые устройства.','Покажите, откуда открыть список карт лояльности.'],
+ ['Купоны','На экране купонов две вкладки. Откроем активное предложение и посмотрим, куда оно уходит после использования.','Нажмите на купон или перейдите в архив внутри смартфона.','Купон уже использовали. Помогите мне его найти.'],
+ ['Карта лояльности','На главной рядом находятся карта и баланс. Проверим, куда ведёт каждое нажатие.','Нажмите на карту и баланс, затем откройте QR-код.','С какого элемента экрана начнём путь к деталям карты?'],
+ ['Заправка и оплата','Разберём три ситуации: оплата на кассе по QR, предоплата и постоплата заправки.','Сравните экраны и найдите, на каком шаге появляется оплата.','Подскажите, в какой момент происходит оплата при предоплате.'],
+ ['База знаний и обращение','Маршрут в приложении мы нашли. Теперь откроем БЗ и выясним, как оформить консультацию.','Посмотрите, как тренер переносит тему и подтему из статьи в учебную форму.','Теперь ваш ход: найдите статью БЗ и запишите, на чём основан выбор темы и подтемы.'],
+ ['Разбор ошибок','На экране ошибка. Сначала выясним, на каком шаге она появилась.','Посмотрите экраны СМС, лимита устройств и оплаты. Для каждого найдите подходящий сценарий в БЗ.','На экране сбой оплаты. Найдите условие, по которому оформляется запрос.'],
+ ['Вопросы группы','Какая часть смартфона ещё вызывает вопросы? Тренер покажет маршрут, а вы его повторите.','Выберите нужный экран и проведите меня по маршруту.','Один короткий вопрос перед финальным звонком.'],
+ ['Финальный звонок','Вы у телефона. Один из вас клиент, второй оператор, третий сверяет маршрут и запись по БЗ.','Откройте экран, который соответствует ситуации вашей тройки.','Разыграйте звонок, затем найдите статью БЗ и заполните форму.']
+];
+let view='welcome',mapZone=0,lastZone=-1;
+const zones=[
+ {name:'Станция поддержки клиентов',x:26,y:33,mark:'☎',color:'#7d3247',thumb:'support',members:[0,8,10,11]},
+ {name:'Цифровой город',x:72,y:33,mark:'◇',color:'#304e84',thumb:'city',members:[1,2,3,4,5,6]},
+ {name:'АЗС',x:25,y:64,mark:'↗',color:'#853449',thumb:'station',members:[7]},
+ {name:'Лаборатория ошибок',x:74,y:63,mark:'!',color:'#564265',thumb:'lab',members:[9]}
+];
+const zoneOf=i=>zones.findIndex(zone=>zone.members.includes(i));
+const topicCoordinates=[
+ [[23,37],[74,35],[30,72],[75,71]],
+ [[18,32],[50,30],[81,33],[19,66],[51,70],[81,67]],
+ [[49,54]],
+ [[55,52]]
+];
+const zoneObjects=[0,3,7,9];
+function pinMarker(object,label,state){
+ const badge=state==='done'?'✓':state==='locked'?'🔒':'';
+ return '<span class="object-icon" aria-hidden="true"><span class="object-art" style="--col:'+(object%4)+';--row:'+Math.floor(object/4)+'"><img src="'+references.objects+'" alt=""></span>'+(badge?'<span class="object-status">'+badge+'</span>':'')+'</span><span class="pin-label">'+esc(label)+'</span>';
+}
+const hints=[
+ 'Прислушайтесь к тому, что клиент уже сказал. Какой вопрос поможет определить его экран?',
+ 'Номер в приложении показывает установленную версию. Актуальную рекомендованную версию найдите в статье БЗ.',
+ 'Код из сообщения вводит сам клиент. После кода уточните, видит ли он список карт или анкету.',
+ 'Цена и виды топлива находятся в карточке конкретной станции. Попробуйте раскрыть карточку.',
+ 'Подключённая карта лояльности и банковская карта находятся в разных пунктах настроек.',
+ 'Сравните названия вкладок «Купоны» и «Архив».',
+ 'Нажмите отдельно на карту и на баланс. Что открывает каждое действие?',
+ 'Сначала определите, где клиент платит: на кассе или на экране заправки.',
+ 'В статье БЗ найдите условие, при котором применяется именно эта пара «тема и подтема».',
+ 'Уточните, что было до сообщения об ошибке. Одинаковая жалоба может относиться к разным операциям.',
+ 'Покажите путь с исходного экрана и попросите участника повторить его своими словами.',
+ 'Наблюдатель сверяет не только тему и подтему, но и строку БЗ, на которую опирался оператор.'
+];
+const screenHints={
+ 3:'С главной можно перейти к баллам и QR-коду. Назовите, какой экран откроете для клиента.',
+ 9:'Клиент **вводит код сам**. Если сообщения нет, уточните, доступен ли повторный запрос.',
+ 11:'Действующий участник выбирает нужную карту из списка.',
+ 39:'Карта и баланс открывают разные экраны. Нажмите на нужную область.',
+ 55:'Активная вкладка показывает предложения, которые ещё можно использовать.',
+ 59:'Архив показывает использованные купоны.',
+ 97:'Быстрая оплата на кассе доступна при привязанной карте и включённом LUK Pay.',
+ 112:'Здесь указана **установленная версия**. Актуальную версию проверяем в БЗ.',
+ 128:'Уточните, **завершилась ли заправка** и на каком шаге клиент нажал «Оплатить».'
+};
+const ordering=['Выбрать действующую карту','Ввести номер телефона','Ввести код из СМС'];
+const correctOrder=[1,2,0];
+const knownPairs={8:['сайт/мп','код смс (конс)']};
+const normalize=s=>s.toLowerCase().replace(/[«»]/g,'').replace(/ +/g,' ').split('/').map(part=>part.trim()).join('/');
+let shown={},visibleReplies=0,order=[],caseIndex=0,caseStage=0,revealOrder=false;
+const paymentExamples=[
+ ['Как подключить быструю оплату на кассе?','Сайт/МП → Оплата ЛУК пэй (конс)'],
+ ['Проблема с LUK Pay, которую действующая инструкция предписывает оформить как запрос','Сайт/МП → Оплата ЛУК пэй (запрос)'],
+ ['Сбой при оплате заправки через МП, передаваемый по инструкции','Оплата в МП (запрос)']
+];
+function signal(correct){
+ if(!state.sound)return;
+ try{
+   const Ac=window.AudioContext||window.webkitAudioContext;
+   if(!Ac)return;
+   if(!audio)audio=new Ac();
+   audio.resume();
+   const o=audio.createOscillator(),gain=audio.createGain(),now=audio.currentTime;
+   o.type='sine';o.frequency.setValueAtTime(correct?570:260,now);
+   o.frequency.exponentialRampToValueAtTime(correct?780:190,now+.12);
+   gain.gain.setValueAtTime(.075,now);gain.gain.exponentialRampToValueAtTime(.001,now+.2);
+   o.connect(gain);gain.connect(audio.destination);o.start(now);o.stop(now+.21);
+ }catch{}
+}
+let audio;
+const poseByLesson=[0,1,1,1,3,4,1,1,3,2,2,4];
+let lastPose=-1;
+
+function setPose(pose){
+ if(pose===lastPose)return;
+ lastPose=pose;
+ $('world-hero').innerHTML='<div class="hero-pose" style="--col:'+(pose%3)+';--row:'+Math.floor(pose/3)+'"><img alt="" src="'+references.character+'"></div>';
+}
+const teaching={
+ 1:[['Скачайте или обновите МП','Откройте **RuStore** на Android и найдите «АЗС ЛУКОЙЛ».','Выберите установку или проверьте наличие обновления.'],['Проверьте установленную версию','Откройте **Меню → Настройки → О приложении**.'],['Спросите группу','Какая сейчас **актуальная версия** указана у нас в статье в Базе знаний?']],
+ 2:[['Войдите по телефону','Введите **номер телефона**, затем код из СМС.','Код вводит сам владелец телефона.'],['Если карта уже есть','Выберите **действующую карту** из списка и нажмите «Далее».'],['Если карты нет','Создайте **виртуальную карту**. При упрощённой регистрации заполните анкету и подтвердите согласия.'],['Если нужна другая карта','Нажмите **«Добавить карту»**. Карта на другом номере по этому маршруту не подключится.']],
+ 3:[['Посмотрите на главную','Найдите **уровень и баланс**. Истории, накопления и купоны видны, если они доступны.'],['Пройдите нижнюю панель','Откройте по очереди **«Главная»**, «Заправиться», «QR-код», «Карта АЗС» и «Меню».'],['Где искать цену','В карточке выбранной АЗС разверните **«Топливо и цены»**.']],
+ 4:[['Откройте настройки','Нажмите **Меню → Настройки**.'],['Что можно изменить','В профиле доступны личные данные. Отдельно находятся **карты**, способы оплаты, уведомления и оформление.'],['Что находится в безопасности','Найдите **подключённые устройства** и удаление учётной записи. Остановитесь до подтверждения.']],
+ 5:[['Найдите активный купон','Откройте **Меню → Купоны**. Найдите срок и способ предъявления.'],['Найдите использованный купон','Откройте вкладку **«Архив»**.']],
+ 6:[['Карта и баланс','**Карта** открывает расчётный период. **Баланс** открывает детали.'],['QR-код на кассе','QR-код доступен с нижней панели. Для следующей покупки нужен **новый код**.'],['Выберите нужную карту','Кнопка **«Сменить»** выбирает подключённую карту. Новую добавляют через настройки.']],
+ 7:[
+   ['LUK PAY · Как работает','Клиент может оплатить **любую покупку на кассе АЗС** в одно действие. Он показывает **QR-код карты лояльности**, и деньги автоматически списываются с привязанной банковской карты.'],
+   ['LUK PAY · Где включить','Откройте **Меню → Настройки → Способы оплаты**. Добавьте банковскую карту, если она ещё не привязана. Без неё функция недоступна.'],
+   ['LUK PAY · Как включить','В разделе **«Быстрая оплата по QR-коду»** включите **«Использовать карту»**.','На экране карты лояльности функция отобразится активной. Там клиент может выключить её тумблером.'],
+   ['LUK PAY · Как оплатить','На экране карты лояльности проверьте, что **быстрая оплата включена и карта привязана**. Предъявите **QR-код карты лояльности** на кассе.','Деньги спишутся автоматически с привязанной банковской карты.'],
+   ['LUK PAY · Как фиксировать обращение','Тема **САЙТ/МП**. Подтемы **Оплата ЛУК пэй (конс)** / **Оплата ЛУК пэй (запрос)**.','Откройте статью в БЗ. Какую подтему вы выберете, если клиент спрашивает, как включить оплату? В каком случае статья предписывает оформить запрос?'],
+   ['Предоплата заправки','Выберите параметры и оплатите топливо **до налива**.'],
+   ['Постоплата заправки','Проверьте данные **завершённой заправки** и перейдите к оплате.'],
+   ['Постоплата · Способы оплаты','При выборе **СБП** клиенту предложат перейти в приложение банка, установленное на его устройстве.','При выборе **банковской карты** откроется страница банка. Клиент сам вводит номер карты, месяц и год окончания срока действия и код CVC/CVV.']
+ ],
+ 8:[['Уточните цель клиента','Запишите, **что нужно клиенту** и чем закончилась консультация.'],['Найдите основание в БЗ','Откройте статью и найдите **условия фиксации**.'],['Заполните форму','Перенесите **тему и подтему** из БЗ. Запишите только подтверждённый результат.']],
+ 9:[['Определите момент сбоя','Уточните **экран, шаг и точное сообщение**.','Узнайте, что клиент уже пробовал.']],
+ 10:[['Вопрос о функции','Покажите **маршрут с исходного экрана**. Попросите участника повторить его.'],['Вопрос о фиксации','Откройте **нужную статью БЗ** и покажите условие выбора категории.']],
+ 11:[['Распределите роли','Один участник — **клиент**, второй — оператор, третий — наблюдатель.'],['Проведите звонок','Уточните экран и цель. Помогите клиенту и **подтвердите результат**.'],['Оформите обращение','Найдите **тему и подтему в БЗ**. Наблюдатель сверяет запись.']]
+};
+const blockOutcomes=[
+ ['Сначала уточняем, **какой экран видит клиент**.'],
+ ['Устанавливаем и обновляем Android через **RuStore**.','Установленную версию смотрим в приложении, актуальную — в **БЗ**.'],
+ ['Клиент вводит код СМС сам. При входе выбирает **свою карту** из списка.'],
+ ['Различаем вкладки **«Заправиться»**, **«QR-код»**, **«Карта АЗС»** и **«Меню»**.'],
+ ['Профиль, карта и способы оплаты открываются из **«Настроек»**.'],
+ ['Действующие купоны открываем в разделе **«Купоны»**, использованные — в **«Архиве»**.'],
+ ['Нажатие на карту открывает период, на баланс — **детали карты**.'],
+ ['**Предоплата** — до налива, **постоплата** — после. LUK Pay — оплата на кассе по QR.'],
+ ['Сверяем в БЗ **условие фиксации, тему и подтему**. Записываем подтверждённый результат.'],
+ ['Уточняем **экран, шаг и текст ошибки**. Ответ на выбранный вопрос разбираем по исходному алгоритму.'],
+ ['Ответ на вопрос о функции подтверждаем **маршрутом по экрану**, фиксацию — статьёй БЗ.'],
+ ['Сверяем **вопросы оператору, маршрут, категорию и итоговую запись** по чек-листу.']
+];
+const finalChecklist=[
+ 'Определил платформу и уточнил, **какой экран** видит клиент.',
+ 'Выяснил цель обращения и, если есть сбой, **шаг и текст ошибки**.',
+ 'Подсказал **следующее действие** и попросил подтвердить результат.',
+ 'Нашёл в **БЗ** нужную статью и условия фиксации.',
+ 'Выбрал **тему и подтему**, записал факты и результат.'
+];
+const faqSlides=faq.map(item=>{
+ const pages=[];
+ let count=0;
+ for(const paragraph of item.answer){
+   const words=paragraph.split(/\s+/).length;
+   if(!pages.length||count+words>48){pages.push([]);count=0;}
+   pages.at(-1).push(paragraph);
+   count+=words;
+ }
+ return {...item,pages};
+});
+let teachPage=0,authTask=false,labCase=0,labPage=-1,addon='',gameAnimation=false,introCallRead=false;
+let inspectorKey='',voicePlayer=null,voiceUtterance=null,voiceToken=0,voicePlaying=false,voiceMessage='',inspectorStandLesson=-1;
+function voiceButton(){
+ const button=$('read-inspector'), message=$('voice-status');
+ if(button)button.textContent=voicePlaying?'Стоп':'Озвучить';
+ if(message)message.textContent=voiceMessage;
+}
+function stopInspector(){
+ voiceToken++;
+ if(voicePlayer){voicePlayer.pause();voicePlayer=null;}
+ if(voiceUtterance&&'speechSynthesis' in window)window.speechSynthesis.cancel();
+ voiceUtterance=null;
+ voicePlaying=false;
+ voiceMessage='';
+ voiceButton();
+}
+function inspectorText(i,full){
+ const [, , , , , , question, , options]=lessons[i];
+ if(!full)return question;
+ const labels=i===0?['Оператор номер один.','Оператор номер два.','Оператор номер три.']:['Первый вариант.','Второй вариант.','Третий вариант.'];
+ return [question,...options.map((item,j)=>labels[j]+' '+item)].join(' ');
+}
+function speakInspector(){
+ if(!inspectorKey)return;
+ stopInspector();
+ const token=voiceToken;
+ const [i,part]=inspectorKey.split('-');
+ const finish=(message='')=>{
+   if(token!==voiceToken)return;
+   voicePlaying=false;
+   voiceMessage=message;
+   voiceButton();
+ };
+ const fallback=()=>{
+   if(token!==voiceToken)return;
+   if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){finish('Озвучка недоступна в этом браузере.');return;}
+   const list=window.speechSynthesis.getVoices().filter(item=>/^ru([-_]|$)/i.test(item.lang));
+   if(!list.length){finish('В браузере пока нет русского голоса.');return;}
+   const ru=list.find(item=>/pavel|павел|dmitry|дмитрий/i.test(item.name))||list[0];
+   const utterance=new SpeechSynthesisUtterance(inspectorText(Number(i),part==='full'));
+   voiceUtterance=utterance;
+   utterance.voice=ru;utterance.lang='ru-RU';utterance.pitch=.86;utterance.rate=.91;
+   utterance.onend=()=>finish();
+   utterance.onerror=()=>finish('Озвучка недоступна. Попробуйте ещё раз.');
+   voicePlaying=true;voiceButton();
+   window.speechSynthesis.speak(utterance);
+ };
+ if(voices[inspectorKey]){
+   voicePlayer=new Audio(voices[inspectorKey]);
+   voicePlayer.onended=()=>finish();
+   voicePlaying=true;voiceButton();
+   voicePlayer.play().catch(fallback);
+ }else fallback();
+}
+const pillarPalettes=[
+ ['#c9ad96','#f5e4d4','#fff3e5','#9b7963'],
+ ['#adc2c7','#e5efeb','#f3f7ee','#789a9d'],
+ ['#d6a9a5','#f7e1d9','#fff2e8','#af7577'],
+ ['#aec2cf','#e6f0f1','#f0faf8','#8299af'],
+ ['#bcaeae','#f0e5e2','#fcf5ec','#95828c'],
+ ['#ceb095','#f8ebd4','#fff5e2','#a48669'],
+ ['#d1ac76','#f8e9c4','#fffae3','#ab8759'],
+ ['#c9a5a0','#f7e4dd','#fff2e9','#a07d79'],
+ ['#bfc5b6','#eef1df','#faf6e6','#899787']
+];
+function renderQuizBackdrop(i,isQuiz){
+ const scene=$('quiz-scenery');
+ scene.hidden=!isQuiz;
+ if(!isQuiz){inspectorStandLesson=-1;if(inspectorKey){inspectorKey='';stopInspector();}return;}
+ const tile=quizWorld[i];
+ if(scene.dataset.tile!==String(tile)){
+   scene.dataset.tile=tile;
+   scene.innerHTML='<span style="--col:'+(tile%3)+';--row:'+Math.floor(tile/3)+'"><img src="'+references.quiz+'" alt=""></span>';
+   // Percentages on the absolute image are relative to the full backdrop.
+   scene.style.setProperty('--col',tile%3);
+   scene.style.setProperty('--row',Math.floor(tile/3));
+   const stage=document.querySelector('main');
+   ['stone','light','cap','edge'].forEach((part,j)=>stage.style.setProperty('--pillar-'+part,pillarPalettes[tile][j]));
+ }
+}
+function syncInspector(i,isQuiz){
+ if(!isQuiz)return;
+ const wanted=i+'-'+(i===0&&visibleReplies<lessons[i][8].length?'question':'full');
+ if(inspectorKey!==wanted){
+   stopInspector();
+   inspectorKey=wanted;
+   if(state.voice)speakInspector();
+ }else voiceButton();
+}
+const featureSeen=new Set();
+const appFeatures=[
+ ['Карта',6,'создать ВИРТУАЛЬНУЮ КАРТУ ЛОЯЛЬНОСТИ;'],
+ ['QR и NFC',3,'использовать QR-код в приложении или функцию NFC для списания и начисления баллов;'],
+ ['Баланс',8,'просматривать баланс карты;'],
+ ['Маршрут',1,'построить маршрут до ближайшей АЗС «ЛУКОЙЛ»;'],
+ ['Выбор АЗС',4,'выбирать заправку по виду топлива и АЗС, способам оплаты, услугам и акциям;'],
+ ['Оплата',7,'оплачивать топливо из мобильного приложения;'],
+ ['Акции',5,'узнавать об акциях и предложениях партнеров.']
+];
+const installReply=[
+ 'Если на вашем устройстве уже установлено мобильное приложение «АЗС ЛУКОЙЛ» (версии 4.9 и выше), не удаляйте его - функции продолжают работать без ограничений.',
+ 'В связи с тем, что приложение временно недоступно в App Store и Google Play, мы рекомендуем использовать альтернативные способы установки:',
+ '- для iOS и других устройств: перейдите на сайт azs.lukoil.ru и установите веб-приложение на экран мобильного устройства. Для входа пройдите авторизацию по номеру телефона, введите код из СМС и выберите карту для подключения.',
+ '- для Android: установите или обновите мобильное приложение «АЗС ЛУКОЙЛ» из магазина RuStore.',
+ 'Узнать актуальную версию мобильного приложения можно в разделе Меню - Настройки - О приложении.'
+];
+const limitCopy=[
+ 'При подключении устройства возможна ошибка подключения.',
+ 'ВАЖНО! 1 карта лояльности может быть привязана на не более чем 4 устройствах.',
+ 'Нажимаем кнопку Отвязать устройства. Если клиент нажимает "Подтвердить", то карта отвязывается с остальных устройств.',
+ 'Необходимо заново пройти этап авторизации по номеру телефона.'
+];
+const quizWorld={0:0,1:1,2:2,3:3,4:4,5:5,6:6,7:7,10:8};
+function objectImage(n){
+ return '<span class="object-icon" aria-hidden="true"><span class="object-art" style="--col:'+(n%4)+';--row:'+Math.floor(n/4)+'"><img src="'+references.objects+'" alt=""></span></span>';
+}
+function featuresPanel(){
+ return '<div class="feature-layout"><p class="feature-instruction">Наведите на значок или нажмите на него, чтобы открыть функцию.</p><div class="feature-grid">'+appFeatures.map(([label,img],j)=>'<button class="feature-icon'+(featureSeen.has(j)?' revealed':'')+'" type="button" data-feature="'+j+'" aria-pressed="'+featureSeen.has(j)+'">'+objectImage(img)+esc(label)+'</button>').join('')+'</div><p id="feature-count" aria-live="polite">Открыто '+featureSeen.size+' из '+appFeatures.length+'</p><ul id="feature-list" class="feature-list" '+(featureSeen.size?'':'hidden')+'>'+appFeatures.map(([, , copy],j)=>featureSeen.has(j)?'<li data-index="'+j+'">'+esc(copy)+'</li>':'').join('')+'</ul></div>';
+}
+function revealFeature(button){
+ const j=Number(button.dataset.feature);
+ if(featureSeen.has(j))return;
+ featureSeen.add(j);
+ button.classList.add('revealed');
+ button.setAttribute('aria-pressed','true');
+ $('feature-count').textContent='Открыто '+featureSeen.size+' из '+appFeatures.length;
+ const list=$('feature-list');
+ list.hidden=false;
+ const item=document.createElement('li');
+ item.dataset.index=j;
+ item.textContent=appFeatures[j][2];
+ const after=[...list.children].find(li=>Number(li.dataset.index)>j);
+ list.insertBefore(item,after||null);
+}
+const installHighlights=[
+ ['версии 4.9 и выше','не удаляйте его'],
+ ['временно недоступно в App Store и Google Play'],
+ ['для iOS и других устройств','авторизацию по номеру телефона','код из СМС'],
+ ['для Android','RuStore'],
+ ['Меню - Настройки - О приложении']
+];
+function highlightExact(line,phrases){
+ let html=esc(line);
+ for(const phrase of phrases)html=html.replace(esc(phrase),'<mark class="key-point">'+esc(phrase)+'</mark>');
+ return html;
+}
+function renderAddon(){
+ if(addon==='install'){
+   return '<h2>Не могу скачать/обновить приложение</h2><h3>Универсальный ответ</h3><div class="universal-copy">'+installReply.map((line,j)=>'<p>'+highlightExact(line,installHighlights[j]).replace('azs.lukoil.ru','<a href="http://azs.lukoil.ru/" target="_blank" rel="noopener noreferrer">azs.lukoil.ru</a>')+'</p>').join('')+'</div><div class="trainer-actions"><button id="install-remember" class="secondary" type="button">Запомни</button></div>';
+ }
+ return '<h2>Превышен лимит подключенных устройств</h2><div class="universal-copy limit-layout"><div>'+limitCopy.map((line,j)=>'<p>'+(j===1?keyText(line.replace('ВАЖНО!','**ВАЖНО!**')):j===2?keyText(line.replace('Отвязать устройства','**Отвязать устройства**')):esc(line))+'</p>').join('')+'</div><div class="limit-art"><img src="'+assets[34]+'" alt="Лимит подключенных устройств"><img src="'+assets[36]+'" alt="Подтверждение отвязки"></div></div>';
+}
+function pillarArt(tile){
+ return '<span class="pillar-piece" aria-hidden="true" style="--piece-col:'+(tile%3)+';--piece-row:'+Math.floor(tile/3)+'"><img src="'+references.pillars+'" alt=""></span>';
+}
+const retryClues={
+ 0:'Подумайте, кто первым уточняет ситуацию клиента.',
+ 1:'Вспомните, где оператор сверяет рекомендации.',
+ 2:'Посмотрите, какие карты предлагает приложение после входа.',
+ 3:'Вспомните назначение кнопок нижней панели.',
+ 4:'Сверьтесь с экраном настроек профиля.',
+ 5:'Проверьте, в какой вкладке хранятся использованные купоны.',
+ 6:'Сравните, что открывается при нажатии на карту и при нажатии на баланс.',
+ 7:'Вспомните, в какой момент начинается налив при предоплате.',
+ 10:'Сравните сведения на экране приложения и в статье БЗ.'
+};
+function renderGame(i,opts,correct,reason){
+ const pillar=pillarArt(quizWorld[i]);
+ const enters=inspectorStandLesson!==i;
+ inspectorStandLesson=i;
+ const question=lessons[i][6], scenario=i===0?'':lessons[i][7];
+ const shownOptions=i===0?opts.slice(0,visibleReplies):opts;
+ const available=shownOptions.length===opts.length, selected=state.answers[i];
+ const judged=shown[i]===true&&selected!==undefined;
+ const success=selected===correct;
+ const pose=judged?(success?5:2):0;
+ const showReply=i===0&&!available?'<button class="primary" id="reveal-reply" type="button">Открыть ответ оператора № '+(visibleReplies+1)+'</button>':'';
+ return '<div class="quiz-intro"><div class="inspector-stand"><img class="inspector" src="'+references.inspector+'" alt=""><span class="inspector-plinth'+(enters?' sliding':'')+'">'+pillar+'</span></div><div class="quiz-speech"><div class="quiz-speaker"><span>Инспектор Ворчун</span><button id="read-inspector" type="button">Озвучить</button></div><h2>'+esc(question)+'</h2>'+(scenario?'<p>'+esc(scenario)+'</p>':'')+'<p id="voice-status" class="voice-status" role="status"></p></div></div><div class="game-field"><span class="game-runner'+(judged?(success?' land':' fall'):'')+'" style="--pose-col:'+(pose%3)+';--pose-row:'+Math.floor(pose/3)+'" aria-hidden="true"><img src="'+references.character+'" alt=""></span><div class="game-platforms'+(i===0?' quiz-long':'')+'">'+shownOptions.map((text,j)=>{
+
+   const picked=selected===j&&judged;
+   return '<button class="'+(picked?(success?'is-right':'is-wrong'):'')+'" type="button" data-answer="'+j+'" aria-pressed="'+picked+'" '+(!available?'disabled':'')+'>'+pillar+'<span class="pillar-label">'+(i===0?'<strong>Оператор № '+(j+1)+'</strong>':'')+esc(text)+'</span></button>';
+ }).join('')+'</div></div>'+showReply+(judged?'<p class="feedback '+(success?'good':'bad')+'" role="status">'+esc(success?'Верно. '+reason:'Пока неверно. '+retryClues[i]+' Попробуйте ещё раз.')+'</p>':'');
+}
+function placeRunner(i,correct){
+ const guy=$('panel').querySelector('.game-runner');
+ const selected=state.answers[i], target=$('panel').querySelector('[data-answer="'+selected+'"]');
+ if(!guy||!target||!shown[i])return;
+ const field=$('panel').querySelector('.game-field').getBoundingClientRect(), pad=target.getBoundingClientRect();
+ guy.style.setProperty('--land-x',(pad.left+pad.width/2-field.left)/field.width*100+'%');
+ guy.style.setProperty('--land-y',Math.max(4,pad.top-field.top+pad.height*.21-guy.offsetHeight+4)+'px');
+ if(gameAnimation&&state.motion&&!matchMedia('(prefers-reduced-motion: reduce)').matches)guy.classList.add(selected===correct?'jump':'drop');
+ gameAnimation=false;
+}
+function keyText(text){
+ return String(text??'').split('**').map((part,j)=>j%2?'<mark class="key-point">'+esc(part)+'</mark>':esc(part)).join('');
+}
+let stationKey='',printing=0;
+function printBoard(node,copy){
+ const accessible=document.createElement('span');
+ accessible.className='print-a11y';
+ accessible.textContent=copy;
+ node.before(accessible);
+ if(!state.motion||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);
+ const entries=[];
+ while(walker.nextNode()){
+   const text=walker.currentNode;
+   entries.push([text,text.data]);
+   text.data='';
+ }
+ const size=entries.reduce((total,[,value])=>total+value.length,0);
+ const start=performance.now(),duration=Math.min(2350,Math.max(430,size*15));
+ function frame(now){
+   let left=Math.min(size,Math.floor((now-start)/duration*size));
+   for(const [text,value] of entries){
+     text.data=value.slice(0,Math.max(0,left));
+     left-=value.length;
+   }
+   if(now-start<duration)printing=requestAnimationFrame(frame);
+ }
+ printing=requestAnimationFrame(frame);
+}
+function renderStation(i,s,visible){
+ const station=$('station-scene');
+ station.hidden=!visible;
+ station.classList.toggle('station-travel',visible&&s===4);
+ if(!visible){cancelAnimationFrame(printing);stationKey='';return;}
+ const key=i+':'+s+':'+state.motion;
+ if(key===stationKey)return;
+ stationKey=key;
+ cancelAnimationFrame(printing);
+ const next=i+1, done=s===3, heading=done?'Итоги блока':'Дальше';
+ const sameZone=next<lessons.length&&zoneOf(i)===zoneOf(next);
+ const destination=next>=lessons.length?'Чек-лист оператора':lessons[next][0];
+ const place=next<lessons.length&&!sameZone?zones[zoneOf(next)].name:'';
+ const pose=done?3:next<lessons.length?4:5;
+ const content=done?'<ul>'+blockOutcomes[i].map(item=>'<li>'+keyText(item)+'</li>').join('')+'</ul>'
+   :'<p class="direction">'+(place?esc(place)+'<br>':'')+'<strong>'+esc(destination)+'</strong></p>';
+ station.innerHTML='<img class="station-art" src="'+references.station+'" alt="Станция с табло">'+(!done?'<img class="station-train" src="'+references.train+'" alt="Поезд">':'')+'<span class="station-hero" aria-hidden="true" style="--col:'+(pose%3)+';--row:'+Math.floor(pose/3)+'"><img src="'+references.character+'" alt=""></span><figcaption class="station-board" tabindex="0"><h2>'+heading+'</h2><div aria-hidden="true" data-print>'+content+'</div></figcaption>';
+ const print=station.querySelector('[data-print]');
+ printBoard(print,done?blockOutcomes[i].map(item=>item.replaceAll('**','')).join(' '):[place,destination].filter(Boolean).join('. '));
+}
+const hotLinks={
+ 108:[[108,4,77,91,8,'Настройки',110]],
+ 110:[[110,4,85,91,8,'О приложении',112]],
+ 39:[[39,7,31,85,11,'Расчётный период',41],[39,7,43,85,7,'Детали карты',43]],
+ 55:[[55,36,11,27,9,'Архив',59],[55,6,22,89,22,'Открыть купон',57]],
+ 59:[[59,5,11,26,9,'Активные купоны',55]],
+ 7:[[7,5,80,90,14,'Перейти к экрану подтверждения',9]],
+ 9:[[9,6,22,88,15,'Перейти к выбору карты',11]]
+};
+const cases=[
+['Баллы','«Не вижу баллы».','Android, открыто меню, вход выполнен.'],
+['СМС','«Нажал вход, код не приходит».','Android, экран ввода кода. Повторный запрос и проверки уже выполнены.'],
+['Постоплата','«Заправился, но не получается оплатить».','Android, экран данных о заправке. Ошибка появилась после кнопки «Оплатить».']
+];
+let state={lesson:0,step:0,done:[],answers:{},notes:{},kb:'',motion:!matchMedia('(prefers-reduced-motion: reduce)').matches,sound:false,voice:true,started:false};
+try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved) state={...state,...saved};}catch{}
+let imageIndex=0,finished=false,shotPickerOpen=false;
+state.intro=Math.max(0,Math.min(2,Number(state.intro)||0));
+const esc=x=>String(x??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch{}}
+function lessonSnapshot(){
+ return {teachPage,imageIndex,visibleReplies,order,revealOrder,authTask,labCase,labPage,addon,introCallRead,caseIndex,caseStage,shown,finished};
+}
+function restoreLesson(){
+ const saved=state.slide||{};
+ ({teachPage=0,imageIndex=0,visibleReplies=0,order=[],revealOrder=false,authTask=false,labCase=0,labPage=-1,addon='',introCallRead=false,caseIndex=0,caseStage=0,shown={},finished=false}=saved);
+}
+function checkpoint(i){
+ if(state.done.includes(i))return '';
+ if(i===0&&!introCallRead||i===11&&caseStage<2||i===9)return '';
+ if(i===2&&!authTask)return revealOrder&&correctOrder.every((n,j)=>order[j]===n)?'':'Соберите маршрут входа и нажмите «Проверить порядок».';
+ const [, , , , , , , , choices, correct]=lessons[i];
+ if(choices.length&&(!shown[i]||state.answers[i]!==correct))return 'Обсудите варианты и выберите верный ответ.';
+ if(i===7&&!state.lukPayChecked)return 'Сверьте тему, подтему и условие фиксации в БЗ. Затем отметьте разбор.';
+ if(i===8||i===11){
+   const note=state.notes[recordKey(i)];
+   if(!note?.checked||!shown[i])return 'Сохраните учебное обращение и откройте разбор записи.';
+   const expected=knownPairs[i];
+   if(expected&&[note.topic,note.subtopic].some((value,j)=>normalize(value||'')!==expected[j]))return 'Уточните тему и подтему по БЗ и сохраните запись ещё раз.';
+   if(!note.confirmed)return 'Подтвердите сверку записи с группой.';
+ }
+ return '';
+}
+function nextUnfinished(){
+ const first=lessons.findIndex((_,j)=>!state.done.includes(j));
+ return first===-1?lessons.length:first;
+}
+function canOpenLesson(index){return Number.isInteger(index)&&index>=0&&index<lessons.length&&index<=nextUnfinished();}
+function canOpenZone(index){return zones[index]?.members.some(canOpenLesson)===true;}
+function resumeIndex(){
+ const next=nextUnfinished();
+ if(next<lessons.length&&(!canOpenLesson(state.lesson)||state.done.includes(state.lesson)))return next;
+ return state.lesson;
+}
+function go(i,s=0,page=0){if(!canOpenLesson(i))return;teachPage=page;addon='';if(i!==state.lesson){visibleReplies=0;order=[];revealOrder=false;authTask=false;caseStage=0;labCase=0;labPage=-1;}if($('screen-zoom').open)$('screen-zoom').close();if(i===0&&s===0){state.intro=0;introCallRead=false;visibleReplies=0;}view='lesson';state.started=true;state.lesson=i;state.step=s;imageIndex=0;shotPickerOpen=false;finished=false;save();render();(s>=3||i===9&&s===2?$('next'):$('title')).focus({preventScroll:true});}
+function kbButton(){return state.kb?'<a class="secondary" target="_blank" rel="noopener noreferrer" href="'+esc(state.kb)+'">Открыть БЗ</a>':'<p class="hint">Откройте рабочую БЗ в соседней вкладке или добавьте её адрес в настройках курса.</p>';}
+function activeCall(i,s,scenario){
+ if(s!==2)return null;
+ if(i===0&&!introCallRead)return {image:0,line:scenario};
+ if(i===9){
+   const item=faqSlides[labCase];
+   return labPage<0?{image:item.scene,line:item.question}
+     :{image:item.scene,paragraphs:item.pages[labPage],role:'Оператор',answer:true};
+ }
+ if(i===11&&caseStage<2)return {image:[0,1,3][caseIndex],line:caseStage===0?cases[caseIndex][1]:cases[caseIndex][2]};
+ return null;
+}
+const mouthCoordinates=[
+ {client:[.268,.32],operator:[.865,.53]},
+ {client:[.234,.29],operator:[.835,.44]},
+ {client:[.352,.30],operator:[.814,.40]},
+ {client:[.272,.31],operator:[.853,.46]}
+];
+let lastCallKey='';
+function positionSpeech(stage=$('dialogue-stage')){
+ if(stage.hidden)return;
+ const line=stage.querySelector('.chat-popup'), art=stage.querySelector('.call-art img');
+ if(!line||!art)return;
+ const tile=Number(stage.dataset.tile), operator=line.classList.contains('is-operator');
+ const [x,y]=mouthCoordinates[tile][operator?'operator':'client'];
+ const scene=stage.getBoundingClientRect(), image=art.getBoundingClientRect();
+ if(!scene.width||!image.width)return;
+ const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
+ const mouthX=clamp(image.left+image.width/2*(tile%2+x)-scene.left,10,scene.width-10);
+ const mouthY=clamp(image.top+image.height/2*(Math.floor(tile/2)+y)-scene.top,10,scene.height-10);
+ const gap=16, edge=9;
+ const available=operator?mouthX-gap-edge:scene.width-mouthX-gap-edge;
+ const width=Math.min(scene.width*.75,Math.max(scene.width*.45,available),720);
+ line.style.setProperty('--say-width',width+'px');
+ const message=line.querySelector('.speech-content');
+ const label=line.querySelector('strong');
+ const frame=getComputedStyle(line);
+ const labelStyle=getComputedStyle(label);
+ const chrome=label.offsetHeight+parseFloat(labelStyle.marginBottom)+parseFloat(frame.paddingTop)+parseFloat(frame.paddingBottom)+parseFloat(frame.borderTopWidth)+parseFloat(frame.borderBottomWidth);
+ line.style.setProperty('--say-readable',Math.max(30,Math.floor(scene.height-2*edge-chrome-2))+'px');
+ if(message.scrollHeight>message.clientHeight)message.tabIndex=0;else message.removeAttribute('tabindex');
+ const left=clamp(operator?mouthX-gap-line.offsetWidth:mouthX+gap,edge,scene.width-line.offsetWidth-edge);
+ const top=clamp(mouthY-Math.min(37,line.offsetHeight*.4),edge,scene.height-line.offsetHeight-edge);
+ line.style.setProperty('--say-left',left+'px');
+ line.style.setProperty('--say-top',top+'px');
+ line.style.setProperty('--tail-y',clamp(mouthY-top,10,Math.max(10,line.offsetHeight-10))+'px');
+ stage.dataset.mouthX=String(Math.round(mouthX));
+ stage.dataset.mouthY=String(Math.round(mouthY));
+}
+function renderCall(call){
+ const stage=$('dialogue-stage');
+ stage.hidden=!call;
+ stage.classList.toggle('faq-answer',!!call?.answer);
+ if(!call){lastCallKey='';return;}
+ const key=JSON.stringify(call);
+ if(key===lastCallKey){requestAnimationFrame(()=>positionSpeech(stage));return;}
+ lastCallKey=key;
+ stage.dataset.tile=call.image;
+ const words=call.paragraphs||[call.line];
+ stage.innerHTML='<div class="call-art" style="--col:'+(call.image%2)+';--row:'+Math.floor(call.image/2)+'"><img src="'+references.calls+'" alt="Клиент со смартфоном и оператор в локации"></div><figcaption class="call-line chat-popup'+(call.role==='Оператор'?' is-operator':'')+'" aria-live="polite"><strong>'+esc(call.role||'Клиент')+'</strong><div class="speech-content">'+words.map(t=>'<p>'+esc(t)+'</p>').join('')+'</div></figcaption>';
+ stage.querySelector('img').addEventListener('load',()=>positionSpeech(stage),{once:true});
+ requestAnimationFrame(()=>positionSpeech(stage));
+}
+new ResizeObserver(()=>positionSpeech()).observe($('dialogue-stage'));
+function showLocation(zone){
+ if(zone===lastZone)return;
+ lastZone=zone;
+ $('world-scene').style.setProperty('--scene-center',['-20%','-80%','-19%','-82%'][zone]);
+ $('world-scene').style.setProperty('--scene-row',Math.floor(zone/2));
+ $('world-scene').innerHTML='<img class="stage-enter" src="'+references.scenes+'" alt="">';
+}
+function animatePanel(){
+ let delay=0;
+ for(const child of $('panel').children){
+   if(child.matches('.intro-question,.steps,script'))continue;
+   child.classList.add('stage-enter');
+   child.style.setProperty('--delay',delay+'ms');
+   delay=Math.min(delay+120,600);
+ }
+}
+function recordKey(lesson){return lesson===11?'call-'+caseIndex:lesson;}
+function render(){
+ const i=state.lesson,s=state.step,[name,time,title,lead,notes,shots,question,scenario,opts,correct,reason]=lessons[i];
+ const progress=nextUnfinished();
+ $('status').textContent='Пройдено '+progress+' из '+lessons.length;
+ $('progress').value=progress;
+ $('meta').textContent=(i+1)+' / '+lessons.length+'  ·  '+time+'  ·  '+name;
+ $('title').textContent=finished?'Курс завершён':title;
+ const panel=$('panel');
+ const isFaq=view==='lesson'&&!finished&&i===9&&s===2;
+ const isStation=view==='lesson'&&!finished&&s>=3;
+ const isCase=view==='lesson'&&!finished&&i===11&&s===2&&caseStage<2;
+ const isIntroCall=view==='lesson'&&!finished&&i===0&&s===2&&!introCallRead;
+ const isFeature=view==='lesson'&&!finished&&i===1&&s===0&&teachPage===0;
+ const isAddon=view==='lesson'&&!finished&&s===1&&!!addon;
+ const isQuiz=view==='lesson'&&!finished&&s===2&&opts.length>0&&!isIntroCall&&(i!==2||authTask);
+ const call=view==='lesson'&&!finished?activeCall(i,s,scenario):null;
+ renderQuizBackdrop(i,isQuiz);
+ renderCall(call);
+ renderStation(i,s,isStation);
+ document.querySelector('main').dataset.mode=isStation?'station':isFaq||isCase||isIntroCall?'faq-full':isFeature?'feature':isAddon?'addon':isQuiz?'quiz':call?'dialogue':'';
+ $('case-controls').hidden=!isCase;
+ if(isCase)$('case-controls').innerHTML=cases.map(([label],j)=>'<button type="button" class="secondary" data-case="'+j+'" aria-pressed="'+(caseIndex===j)+'">'+esc(label)+'</button>').join('');
+ $('lab-next-case').hidden=!isFaq;
+ $('lab-next-case').disabled=labCase+1>=faqSlides.length;
+ $('lab-wrap').hidden=!isFaq;
+ $('lab-wrap').disabled=isFaq&&!state.done.includes(i)&&labPage+1<faqSlides[labCase].pages.length;
+ $('course-finale').hidden=view!=='finale';
+ $('game-map').hidden=view!=='welcome';
+ $('location-view').hidden=view!=='location';
+ $('world-device').hidden=view!=='lesson';
+ $('lesson-area').hidden=view!=='lesson';
+ $('map-toggle').setAttribute('aria-expanded',String(view==='welcome'));
+ document.querySelector('main').dataset.view=view;
+ document.body.classList.toggle('no-motion',!state.motion);
+ if(view==='finale'){
+   $('finale-art').style.backgroundImage='url("'+references.station+'")';
+   if(!$('finale-art').hasChildNodes())$('finale-art').innerHTML='<span class="station-hero" style="--col:2;--row:1"><img src="'+references.character+'" alt=""></span>';
+   const total=finalChecklist.length, count=(state.checklist||[]).length;
+   $('finale-result').textContent=count===total?'Все '+total+' пунктов чек-листа отмечены.':'Чек-лист: отмечено '+count+' из '+total+'. Осталось проверить: '+(total-count)+'.';
+   return;
+ }
+ if(view==='welcome'){
+   const resume=resumeIndex();
+   $('resume-course').hidden=false;
+   $('resume-course').textContent=progress===lessons.length?'Открыть финал':state.started?'Продолжить':'Начать';
+   $('route-status').textContent=progress<lessons.length
+     ?'Следующая тема: '+lessons[progress][0]+' · '+zones[zoneOf(progress)].name
+     :'Курс пройден. Все темы открыты для повторения.';
+   $('map-board').innerHTML='<img src="'+references.map+'" alt="Миниатюрный город с АЗС, станцией поддержки и лабораторией">'+zones.map((zone,j)=>{
+     const count=zone.members.filter(k=>k<progress).length;
+     const open=canOpenZone(j);
+     const next=progress<lessons.length&&zoneOf(progress)===j;
+     const status=open?'пройдено '+count+' из '+zone.members.length:'локация закрыта';
+     const marker=!open?'locked':count===zone.members.length?'done':'';
+     return '<button class="map-pin object-pin'+(next?' is-next':'')+'" type="button" data-zone="'+j+'" style="--x:'+zone.x+'%;--y:'+zone.y+'%" aria-label="'+esc(zone.name+' — '+status)+'" '+(!open?'disabled':'')+'>'+pinMarker(zoneObjects[j],zone.name,marker)+'</button>';
+   }).join('');
+   return;
+ }
+ if(view==='location'){
+   const zone=zones[mapZone];
+   $('location-title').textContent=zone.name;
+   $('location-scene').innerHTML='<img src="'+references.scenes+'" alt="" style="--col:'+(mapZone%2)+';--row:'+Math.floor(mapZone/2)+'">';
+   $('location-themes').innerHTML=zone.members.map((j,k)=>{
+     const done=j<progress, open=canOpenLesson(j);
+     const marker=done?'done':open?'':'locked';
+     const [x,y]=topicCoordinates[mapZone][k];
+     return '<button class="map-pin object-pin topic-pin '+(done?'completed':open?'is-next':'')+'" style="--x:'+x+'%;--y:'+y+'%" type="button" data-i="'+j+'" '+(!open?'disabled':'')+' aria-label="'+esc(lessons[j][0]+(open?'':' — закрыто. Сначала пройдите: '+lessons[j-1][0]))+'">'+pinMarker(j,lessons[j][0],marker)+'</button>';
+   }).join('');
+   return;
+ }
+ $('lesson-area').dataset.step=s;
+ $('hint-open').hidden=finished||isFaq||isCase||isIntroCall||isStation||isFeature||isAddon||i===0&&s===0;
+ $('world-device').hidden=isStation||isFeature||isAddon||isQuiz&&!call;
+ showLocation(zoneOf(i));
+ const showingScreen=s===1&&!finished&&!isAddon;
+ $('world-viewport').hidden=showingScreen||!!call;
+ $('device-demo').hidden=!showingScreen;
+ if(!showingScreen)$('device-demo').replaceChildren();
+ const answer=state.answers[i];
+ const pose=finished||i===11&&s===3?5:
+   i===0&&s===0?[0,2,4][state.intro]:
+   s===2&&shown[i]&&answer!==undefined?(answer===correct?5:3):
+   s===2?3:s===3?4:poseByLesson[i];
+ setPose(pose);
+
+ if(finished){
+   const count=lessons.length-progress;
+   const checked=state.checklist||[];
+   panel.innerHTML='<h2>Чек-лист оператора</h2><div class="checklist-final">'+finalChecklist.map((item,j)=>'<label><input type="checkbox" data-check="'+j+'" '+(checked.includes(j)?'checked':'')+'><span>'+keyText(item)+'</span></label>').join('')+'</div><button id="homework" class="primary" type="button">Открыть тренажёр</button>'+(count?'<p class="scope">На карте ещё есть неотмеченные разделы.</p>':'');
+ }else if(s===0){
+   if(i===0){
+     panel.innerHTML='<p class="intro-question" aria-live="polite"><small>Вопрос '+(state.intro+1)+' из '+notes.length+'</small>'+esc(notes[state.intro])+'</p>';
+   }else if(isFeature){
+     $('title').textContent='Функции приложения';
+     panel.innerHTML=featuresPanel();
+   }else{
+     const pages=teaching[i], offset=i===1?1:0, [heading,statement,detail]=pages[teachPage-offset];
+     const kbPage=(i===1&&teachPage===3)||(i===7&&teachPage===4)||(i===8&&teachPage===1);
+     panel.innerHTML=(pages.length>1?'<p class="slide-count">Шаг '+(teachPage+1-offset)+' из '+pages.length+'</p>':'')+'<div class="micro-slide"><h2>'+esc(heading)+'</h2><p>'+keyText(statement)+'</p>'+(detail?'<p class="micro-detail">'+keyText(detail)+'</p>':'')+'</div>'+(kbPage?kbButton()+'<p class="scope">Актуальные данные проверяйте в БЗ.</p>':'');
+   }
+ }else if(isAddon){
+   panel.innerHTML=renderAddon();
+ }else if(s===1){
+   const [num,cap]=shots[imageIndex];
+   const phoneNav=i===3&&num===3?'<div class="phone-links">'+shots.slice(0,5).map(([,label],j)=>'<button type="button" style="left:'+j*20+'%" data-img="'+j+'" aria-label="'+esc(label)+'" title="'+esc(label)+'"></button>').join('')+'</div>':'';
+   const targets=(hotLinks[num]||[]).flatMap(([,x,y,w,h,label,destination])=>{
+     const index=shots.findIndex(([id])=>id===destination);
+     return index<0?[]:['<button type="button" class="phone-target" data-img="'+index+'" aria-label="'+esc(label)+'" title="'+esc(label)+'" style="left:'+x+'%;top:'+y+'%;width:'+w+'%;height:'+h+'%"></button>'];
+   }).join('');
+   const tabs=shots.length>1?'<div class="thumbs" aria-label="Экраны смартфона">'+shots.map(([,label],j)=>'<button type="button" class="thumb" data-img="'+j+'" aria-pressed="'+(j===imageIndex)+'">'+esc(label)+'</button>').join('')+'</div>':'';
+   const imageTabs=shots.length>5?'<details class="mini-note screen-picker" '+(shotPickerOpen?'open':'')+'><summary>Выбрать экран</summary>'+tabs+'</details>':tabs;
+   const screen='<div class="phone"><div class="phone-screen"><img id="active-screen" src="'+assets[num]+'" alt="'+esc(cap)+'"'+($('screen-zoom').open?'':' role="button" tabindex="0" aria-label="Увеличить: '+esc(cap)+'"')+'>'+phoneNav+targets+'</div><div class="phone-control"><button id="phone-prev" type="button" data-img="'+(imageIndex-1)+'" aria-label="Предыдущий экран" '+(imageIndex===0?'disabled':'')+'>‹</button><span aria-live="polite">'+($('screen-zoom').open?esc(cap):(imageIndex+1)+' / '+shots.length)+'</span><button id="phone-next" type="button" data-img="'+(imageIndex+1)+'" aria-label="Следующий экран" '+(imageIndex===shots.length-1?'disabled':'')+'>›</button></div></div>';
+   const holder=$('screen-zoom').open?$('zoom-content'):$('device-demo');
+   holder.innerHTML=screen;
+   if($('screen-zoom').open)$('device-demo').replaceChildren();
+   panel.innerHTML='<h2>'+esc(cap)+'</h2><p>'+keyText(screenHints[num]||hints[i])+'</p><div class="device-actions"><button id="zoom-open" type="button" class="secondary">Увеличить экран</button></div>'+imageTabs;
+   if(i===8)panel.innerHTML+='<details class="mini-note"><summary>Пример записи по обновлению</summary><p>'+keyText('«Не могу скачать/обновить приложение» → **Сайт/МП → Мобильное приложение (конс)**')+'</p><p>Клиент нашёл карточку в RuStore. Обновление не подтверждено.</p></details>'+kbButton()+'<details class="mini-note"><summary>Примеры оплаты для сверки в БЗ</summary>'+paymentExamples.map(([title,classification])=>'<details class="case"><summary>'+esc(title)+'</summary><p class="hint">'+esc(classification)+'</p></details>').join('')+'</details>';
+ }else if(s===2){
+   panel.innerHTML=(i===2&&!authTask)||i===11||isFaq||isQuiz?'':'<h2>'+esc(question)+'</h2>'+(i===0?'':'<p>'+esc(scenario)+'</p>');
+   if(i===2&&!authTask){
+     const ready=order.length===ordering.length;
+     panel.innerHTML+='<h2>Соберите маршрут входа</h2><div class="terminal"><div class="trainer-actions">'+ordering.map((step,j)=>'<button class="secondary" type="button" data-order="'+j+'" '+(order.includes(j)?'disabled':'')+'>'+esc(step)+'</button>').join('')+'</div><ol class="sequence">'+order.map((j,k)=>'<li>'+(k+1)+'. '+esc(ordering[j])+'</li>').join('')+'</ol><div class="trainer-actions"><button class="secondary" type="button" id="reset-order">Сбросить</button><button class="primary" type="button" id="reveal-order" '+(ready?'':'disabled')+'>Проверить порядок</button></div>'+(revealOrder?'<p class="feedback '+(order.every((n,j)=>n===correctOrder[j])?'good':'bad')+'">Сначала номер телефона, затем код из СМС, после подтверждения — выбор карты.</p>':'')+'</div>';
+   }
+   if(isQuiz){
+     panel.innerHTML+=renderGame(i,opts,correct,reason);
+     if(i===7&&shown[i]&&answer===correct){
+       panel.innerHTML+='<div class="practice-check"><h3>Кейс LUK PAY</h3><p>Клиент спрашивает: «Как включить оплату по QR-коду на кассе?» Покажите путь в приложении. Назовите тему, подтему и условие выбора по статье в БЗ.</p>'+kbButton()+'<details><summary>Открыть разбор</summary><p>Меню → Настройки → Способы оплаты → «Использовать карту». Для консультации: <strong>САЙТ/МП → Оплата ЛУК пэй (конс)</strong>. Условие для подтемы «(запрос)» найдите в рабочей статье.</p></details><label><input type="checkbox" id="luk-pay-checked" '+(state.lukPayChecked?'checked':'')+'> Группа сверила фиксацию по БЗ</label></div>';
+     }
+   }else if(!opts.length&&i!==9){
+     if(i===11&&caseStage>=2){
+       const [,question,details]=cases[caseIndex];
+       panel.innerHTML='<section class="practice-check" aria-labelledby="client-question"><h2 id="client-question">Вопрос клиента</h2><blockquote>'+esc(question)+'</blockquote><p>'+esc(details)+'</p></section>';
+     }
+     const answer=state.notes[recordKey(i)]||{};
+     const fields='<div class="two"><label>Тема обращения<input name="topic" required value="'+esc(answer.topic)+'"></label><label>Подтема<input name="subtopic" required value="'+esc(answer.subtopic)+'"></label></div><label>Суть обращения<textarea name="basis" required rows="3">'+esc(answer.basis)+'</textarea></label><label>Статья или раздел БЗ<input name="article" required value="'+esc(answer.article)+'"></label><details><summary>Справка</summary><p class="hint">Укажите экран, наблюдаемый факт, уже выполненные действия и результат. Найдите в статье БЗ основание для темы и подтемы.</p></details>';
+     if(i!==11||caseStage>=2){
+       const expected=knownPairs[i];
+       const compared=expected?[normalize(answer.topic||''),normalize(answer.subtopic||'')].every((v,j)=>v===expected[j]):null;
+       const assessment=compared===null?'Сверьте категорию с действующей статьёй.':compared?'Подтема совпадает с учебным примером.':'Проверьте запись: категория должна соответствовать этому сценарию, а результат — фактам диалога.';
+       panel.innerHTML+='<div class="terminal"><h3>Учебная система · Новое обращение</h3>'+kbButton()+'<form class="form" id="exercise">'+fields+'<button class="primary">Сохранить учебное обращение</button></form>'+(answer.checked?'<div class="trainer-actions"><button class="secondary" id="reveal-record" type="button">Показать разбор записи</button></div><p class="scope" role="status">Учебное обращение сохранено в браузере.</p>':'')+(answer.checked&&shown[i]?'<p class="feedback '+(compared===false?'bad':compared?'good':'')+'">'+esc(assessment+' '+reason)+'</p>':'')+((answer.checked&&shown[i]&&compared!==false)?'<label class="practice-check"><input type="checkbox" id="record-confirmed" '+(answer.confirmed?'checked':'')+'> Группа сверила запись с БЗ</label>':'')+'</div>';
+     }
+   }
+ }else{
+   panel.replaceChildren();
+ }
+ const pending=s===2&&!finished?checkpoint(i):'';
+ $('completion-status').textContent=pending;
+ $('next').disabled=!!pending;
+ state.slide=lessonSnapshot();
+ save();
+ animatePanel();
+ if(isQuiz)placeRunner(i,correct);
+ syncInspector(i,isQuiz);
+ $('prev').disabled=false;
+ $('next').hidden=(isFaq&&labPage+1>=faqSlides[labCase].pages.length);
+ $('next').textContent=finished?'К финалу':i===0&&s===0&&state.intro<notes.length-1?'Следующий вопрос':
+   isFeature?'К установке':
+   isIntroCall?'К ответам операторов':
+   isCase?(caseStage===0?'Ответ клиента':'К заданию'):
+   s===0&&teachPage+1<(teaching[i]?.length||0)+(i===1?1:0)?'Следующий шаг':
+   s===1&&i===1&&!addon?(imageIndex===lessons[1][5].length-1?'Универсальный ответ':'Где найти версию'):
+   s===1&&i===2&&!addon?'Лимит устройств':
+   i===2&&s===2&&!authTask?'К выбору карты':
+   isFaq?(labPage<0?'Ответ оператора':'Следующая часть ответа'):
+   s<3?'Продолжить':s===3?'Дальше':i===lessons.length-1?'К чек-листу':zoneOf(i)!==zoneOf(i+1)?'Открыть локацию':'Открыть тему';
+}
+function showView(next,zone){
+ if(next==='location'&&!canOpenZone(zone))return;
+ if(next==='finale'&&nextUnfinished()!==lessons.length)return;
+ if(next==='lesson'&&!canOpenLesson(state.lesson)){go(resumeIndex());return;}
+ view=next;
+ if(zone!==undefined)mapZone=zone;
+ render();
+ const target=next==='welcome'?'welcome-title':next==='location'?'location-title':next==='finale'?'finale-title':'title';
+ $(target).focus({preventScroll:true});
+ window.scrollTo({top:0,behavior:'instant'});
+}
+for(const id of ['map-toggle','location-back'])$(id).addEventListener('click',()=>showView('welcome'));
+$('resume-course').addEventListener('click',()=>{
+ if(nextUnfinished()===lessons.length){showView('finale');return;}
+ const target=resumeIndex();
+ if(state.started&&target===state.lesson){
+   if(view!=='lesson')restoreLesson();
+   showView('lesson');
+ }else if(state.started)go(target);
+ else showView('location',zoneOf(target));
+});
+$('finale-map').addEventListener('click',()=>showView('welcome'));
+$('finale-checklist').addEventListener('click',()=>{
+ go(lessons.length-1,4);
+ finished=true;
+ showView('lesson');
+});
+$('lesson-location').addEventListener('click',()=>showView('location',zoneOf(state.lesson)));
+$('map-board').addEventListener('click',e=>{
+ const marker=e.target.closest('[data-zone]');
+ if(marker&&!marker.disabled)showView('location',Number(marker.dataset.zone));
+});
+$('location-themes').addEventListener('click',e=>{
+ const b=e.target.closest('[data-i]');
+ if(b&&!b.disabled){go(Number(b.dataset.i));window.scrollTo({top:0,behavior:'instant'});}
+});
+$('zoom-close').addEventListener('click',()=>$('screen-zoom').close());
+$('screen-zoom').addEventListener('close',()=>{
+ $('zoom-content').replaceChildren();
+ if(state.step===1&&!finished){render();$('zoom-open')?.focus({preventScroll:true});}
+});
+document.addEventListener('click',e=>{
+ const id=e.target.closest('button')?.id;
+ if(id==='read-inspector'){if(voicePlaying)stopInspector();else speakInspector();return;}
+ if(id==='install-remember'){
+   $('hint-title').textContent='Запомни';
+   $('hint-text').innerHTML='Фиксация обращения: тема &quot;<strong>Сайт/МП</strong>&quot; подтема &quot;<strong>Мобильное приложение (конс)</strong>&quot;';
+   $('course-hint').showModal();return;
+ }
+ if(id==='hint-open'){
+   $('hint-title').textContent='Подсказка Лукошки';
+   const {lesson,step}=state;
+   $('hint-text').textContent=step===1?missions[lesson][2]:hints[lesson];
+   $('course-hint').showModal();
+   return;
+ }
+ if(id==='homework'){if(canOpenLesson(11)){caseIndex=2;go(11,2);caseStage=2;render();}return;}
+ if(id==='reveal-reply'){visibleReplies++;render();($('reveal-reply')||$('panel').querySelector('[data-answer]'))?.focus({preventScroll:true});return;}
+ if(id==='reveal-record'){
+   shown[state.lesson]=true;
+   render();return;
+ }
+ if(id==='reset-order'){order=[];revealOrder=false;render();return;}
+ if(id==='reveal-order'){revealOrder=true;signal(order.every((n,j)=>n===correctOrder[j]));render();return;}
+ if(id==='lab-next-case'){
+   if(labCase+1<faqSlides.length){labCase++;labPage=-1;render();$('next').focus({preventScroll:true});}
+   return;
+ }
+ if(id==='lab-wrap'){if(!$('lab-wrap').disabled)go(9,3);return;}
+ if(e.target.closest('[data-feature]')){revealFeature(e.target.closest('[data-feature]'));return;}
+ const pick=e.target.closest('[data-case],[data-order]');
+ if(pick){
+   if(pick.hasAttribute('data-case')){caseIndex=Number(pick.dataset.case);caseStage=0;shown[11]=false;}
+   if(pick.hasAttribute('data-order')&&!pick.disabled){order.push(Number(pick.dataset.order));revealOrder=false;}
+   render();return;
+ }
+ if(id==='zoom-open'||e.target.id==='active-screen'&&!$('screen-zoom').open){
+   $('screen-zoom').showModal();
+   render();
+   $('zoom-close').focus();
+   return;
+ }
+ if(!e.target.closest('#panel,#device-demo,#screen-zoom'))return;
+ const shot=e.target.closest('[data-img]'),ans=e.target.closest('[data-answer]');
+ if(shot&&!shot.disabled){
+   shotPickerOpen=$('panel').querySelector('.screen-picker')?.open||false;
+   imageIndex=Number(shot.dataset.img);
+   const usedControl=shot.id;
+   render();
+   const control=usedControl?$(usedControl):null;
+   (control&&!control.disabled?control:$('screen-zoom').open?$('zoom-close'):$('panel').querySelector('.thumb[aria-pressed=true]'))?.focus({preventScroll:true});
+ }
+ if(ans&&!ans.disabled){state.answers[state.lesson]=Number(ans.dataset.answer);shown[state.lesson]=true;gameAnimation=true;signal(Number(ans.dataset.answer)===lessons[state.lesson][9]);save();render();$('panel').querySelector('[data-answer="'+ans.dataset.answer+'"]').focus({preventScroll:true});}
+});
+$('panel').addEventListener('pointerover',e=>{const b=e.target.closest('[data-feature]');if(b)revealFeature(b);});
+$('panel').addEventListener('focusin',e=>{const b=e.target.closest('[data-feature]');if(b)revealFeature(b);});
+window.addEventListener('resize',()=>{if($('panel').querySelector('.game-runner'))placeRunner(state.lesson,lessons[state.lesson][9]);});
+$('panel').addEventListener('input',e=>{
+ if(e.target.id==='luk-pay-checked'||e.target.id==='record-confirmed'){
+   if(e.target.id==='luk-pay-checked')state.lukPayChecked=e.target.checked;
+   else state.notes[recordKey(state.lesson)].confirmed=e.target.checked;
+   const pending=checkpoint(state.lesson);
+   $('completion-status').textContent=pending;
+   $('next').disabled=!!pending;
+   save();
+   return;
+ }
+ if(e.target.hasAttribute('data-check')){
+   const index=Number(e.target.dataset.check), checked=new Set(state.checklist||[]);
+   if(e.target.checked)checked.add(index);else checked.delete(index);
+   state.checklist=[...checked];save();return;
+ }
+ const form=e.target.closest('#exercise');
+ if(form){state.notes[recordKey(state.lesson)]={...Object.fromEntries(new FormData(form)),checked:false};save();}
+});
+$('panel').addEventListener('submit',e=>{
+ if(e.target.id!=='exercise')return;
+ e.preventDefault();
+ state.notes[recordKey(state.lesson)]={...Object.fromEntries(new FormData(e.target)),checked:true};
+ shown[state.lesson]=false;
+ save();render();$('panel').querySelector('[role=status]').scrollIntoView({block:'nearest'});
+});
+$('config').addEventListener('submit',e=>{e.preventDefault();try{const url=new URL($('kbUrl').value);if(!['https:','http:'].includes(url.protocol))throw Error();state.kb=url.href;save();render();$('saved').textContent='Ссылка сохранена.';}catch{$('saved').textContent='Введите ссылку, которая начинается с https:// или http://.';}});
+$('prev').addEventListener('click',()=>{
+ const {lesson:i,step:s}=state;
+ if(finished){go(i,s);return;}
+ if(i===0&&s===0&&state.intro>0){state.intro--;save();render();return;}
+ if(s===0&&teachPage>0){teachPage--;render();return;}
+ if(s===1&&addon){addon='';render();return;}
+ if(i===11&&s===2&&caseStage>0){caseStage--;render();return;}
+ if(i===0&&s===2&&introCallRead){introCallRead=false;render();return;}
+ if(i===9&&s===2&&labPage>=0){labPage--;render();return;}
+ if(i===9&&s===2&&labCase>0){labCase--;labPage=-1;render();return;}
+ if(i===2&&s===2&&authTask){authTask=false;render();return;}
+ if(s>0){go(i,s-1,s===1?Math.max(0,(teaching[i]?.length||1)-1+(i===1?1:0)):0);return;}
+ showView('location',zoneOf(i));
+});
+$('next').addEventListener('click',()=>{
+ const {lesson:i,step:s}=state;
+ if(view!=='lesson'||!canOpenLesson(i)||$('next').disabled)return;
+ if(finished){showView('finale');return;}
+ if(i===0&&s===0&&state.intro<lessons[0][4].length-1){state.intro++;save();render();return;}
+ if(s===0&&teachPage+1<(teaching[i]?.length||0)+(i===1?1:0)){teachPage++;render();return;}
+ if(s===1&&(i===1||i===2)&&!addon){
+   if(i===1&&imageIndex<lessons[i][5].length-1){imageIndex=lessons[i][5].length-1;render();return;}
+   addon=i===1?'install':'limit';render();return;
+ }
+ if(i===11&&s===2&&caseStage<2){caseStage++;render();return;}
+ if(i===0&&s===2&&!introCallRead){introCallRead=true;render();return;}
+ if(i===2&&s===2&&!authTask){authTask=true;render();return;}
+ if(i===9&&s===2){
+   if(labPage+1<faqSlides[labCase].pages.length){labPage++;render();if($('next').hidden)$('lab-wrap').focus({preventScroll:true});}
+   return;
+ }
+ if(s<4){go(i,s+1);return;}
+ if(!state.done.includes(i))state.done.push(i);
+ save();
+ const following=i+1;
+ if(following>=lessons.length){finished=true;render();$('title').focus();return;}
+ if(zoneOf(i)!==zoneOf(following)){
+   showView('location',zoneOf(following));
+   return;
+ }
+ go(following);
+});
+$('kbUrl').value=state.kb;
+$('motion-setting').checked=state.motion;
+$('sound-setting').checked=state.sound;
+$('voice-setting').checked=state.voice;
+$('reset-progress').addEventListener('click',()=>$('reset-dialog').showModal());
+$('reset-cancel').addEventListener('click',()=>$('reset-dialog').close());
+$('reset-confirm').addEventListener('click',()=>{
+ Object.assign(state,{lesson:0,step:0,intro:0,done:[],answers:{},checklist:[],slide:null,lukPayChecked:false,started:false});
+ shown={};visibleReplies=0;order=[];caseIndex=0;caseStage=0;revealOrder=false;
+ teachPage=0;authTask=false;labCase=0;labPage=-1;addon='';gameAnimation=false;introCallRead=false;
+ featureSeen.clear();imageIndex=0;finished=false;shotPickerOpen=false;
+ save();$('reset-dialog').close();$('course-settings').open=false;
+ showView('welcome');
+});
+$('voice-setting').addEventListener('change',()=>{state.voice=$('voice-setting').checked;save();if(!state.voice)stopInspector();else if(inspectorKey)speakInspector();});
+for(const [id,prop] of [['motion-setting','motion'],['sound-setting','sound']]){
+ $(id).addEventListener('change',()=>{state[prop]=$(id).checked;save();render();});
+}
+$('fullscreen').addEventListener('click',async()=>{
+ try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}
+ catch{$('course-settings').open=true;$('settings-status').textContent='Полноэкранный режим недоступен в этом окне. Откройте курс в отдельной вкладке.';}
+});
+document.addEventListener('fullscreenchange',()=>{$('fullscreen').textContent=document.fullscreenElement?'Выйти из полного экрана':'Во весь экран';});
+$('hint-close').addEventListener('click',()=>$('course-hint').close());
+$('course-hint').addEventListener('close',()=>($('install-remember')||$('hint-open'))?.focus({preventScroll:true}));
+document.addEventListener('keydown',e=>{if(e.target.id==='active-screen'&&!$('screen-zoom').open&&['Enter',' '].includes(e.key)){e.preventDefault();$('zoom-open').click();}});
+render();
+</script>
+</html>
